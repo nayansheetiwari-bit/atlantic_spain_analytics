@@ -1,0 +1,105 @@
+Technical Documentation
+Content Maturity, Release Lifecycle & Playlist Rotation Analysis of Spain Top 50 Songs
+Detailed guide and project requirements for the Content Maturity, Release Lifecycle & Playlist Rotation Analysis of Spain Top 50 Songs analysis.
+
+Background and Context:
+The Spanish music market shows unique traits:
+
+• Strong influence of Latin & regional genres
+• High sensitivity to release freshness
+• Faster playlist rotation compared to UK/US
+• Distinct listener behavior around explicit vs clean content maturity
+For Atlantic Recording Corporation, understanding content lifecycle behavior in Spain is crucial for:
+
+• Release timing optimization
+• Marketing intensity planning
+• Catalog vs fresh release balance
+• Playlist rotation strategy
+Unified Mentor
+Atlantic Recording Corporation
+Problem Statement
+Despite having daily Top 50 playlist data, Atlantic lacks insights into:
+
+• How long songs typically survive on Spain’s Top 50
+• Whether Spanish playlists favor fresh releases or mature tracks
+• How song attributes affect entry speed and exit rate
+• Whether explicit content matures differently than clean content
+• How album vs single tracks behave across their lifecycle
+Without lifecycle intelligence, release strategies risk being copied from other regions, reducing effectiveness in Spain.
+
+Dataset Fields Description:
+Column	Description
+date	Date of playlist snapshot
+position	Playlist rank (1–50)
+song	Song title
+artist	Artist(s)
+popularity	Popularity score from Atlantic API
+duration_ms	Song duration (milliseconds)
+album_type	Single / Album
+total_tracks	Number of tracks in album
+is_explicit	Explicit content flag
+album_cover_url	Album artwork URL
+Analytical Methodology (Step-by-Step)
+Data Validation & Normalization
+• Ensure exactly 50 entries per day
+• Normalize song and artist naming
+• Identify first appearance date per song
+Song Lifecycle Construction
+For each song:
+
+• Entry Date (first appearance)
+• Exit Date (last appearance)
+• Total Days on Playlist
+• Peak Position
+• Time to Peak
+Lifecycle Stage Classification
+Classify songs into stages:
+
+• New Entry (≤7 days)
+• Growth Phase (rank improving)
+• Peak Phase (Top 10 stability)
+• Mature Phase (stable mid-rank)
+• Decline Phase (rank deterioration)
+Playlist Rotation & Churn Analysis
+• Daily entry and exit counts
+• Average churn rate
+• Stability vs volatility measurement
+• Rotation comparison across months
+Content Attribute vs Lifecycle Analysis
+• Explicit vs non-explicit lifecycle comparison
+• Single vs album track longevity
+• Song duration vs retention analysis
+• Album size vs lifecycle stability
+Popularity vs Lifecycle Maturity
+Using:
+
+• Popularity growth vs lifecycle stage
+• Popularity decay patterns
+• Peak popularity timing
+Key Performance Indicators (KPIs)
+KPI Name	Description
+Average Days on Playlist	Lifecycle length
+Entry-to-Peak Time	Maturity speed
+Playlist Churn Rate	Rotation intensity
+Retention Stability Index	Content durability
+Explicit Content Lifecycle Score	Maturity behavior
+Single vs Album Longevity Ratio	Release strategy insight
+Streamlit Web Application Requirements
+Core Modules
+• Song lifecycle timeline visualizer
+• Entry vs exit flow charts
+• Lifecycle stage distribution
+• Content maturity comparisons
+• Playlist churn analytics
+User Capabilities
+• Date range selector
+• Lifecycle stage filter
+• Explicit content toggle
+• Explicit content toggle
+• Album type filter
+Deliverables and Submission
+• Research paper (EDA, insights, recommendations)
+• Streamlit dashboard (live analytics)
+• Executive summary for government stakeholders
+Conclusion
+This project provides lifecycle-centric intelligence for Spain’s music market. By focusing on content maturity, retention, and playlist rotation behavior, it delivers insights that are structurally different from US popularity analytics and UK market structure studies enabling Atlantic Recording Corporation to design Spain-optimized release and promotion strategies grounded in real playlist dynamics.

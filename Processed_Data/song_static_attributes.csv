@@ -1,0 +1,546 @@
+song_id,song,artist,album_type,is_explicit,duration_ms,total_tracks
+0 confianza||rvfv,0 CONFIANZA,Rvfv,album,False,217500.0,20
+"1 de enero, puntacana||rels b","1 de Enero, Puntacana",Rels B,album,False,95000.0,13
+1000cosas||lola indigo,1000COSAS,Lola Indigo & Manuel Turizo,single,False,239482.0,1
+100xciento||foreign teck,100xCiento,Foreign Teck & Eladio Carrion & De La Ghetto,single,True,219682.0,1
+14 febreros||quevedo,14 FEBREROS,Quevedo,album,True,172422.0,18
+2am||sebastian yatra,2AM,Sebastian Yatra & Bad Gyal,single,False,196426.0,1
+2xll||jc reyes,2xLL,JC Reyes & YOVNGCHIMI & Slayter,single,False,178909.0,1
+3 caídas||saiko,3 CAÍDAS,SAIKO,album,False,251565.0,16
+4 prez||cruz cafuné,4 PREZ,Cruz Cafuné,album,True,149484.0,23
+4to 23||aitana,4TO 23,Aitana,single,False,168320.0,1
+50 palos||feid,50 PALOS,Feid,album,True,167240.0,10
+57||karol g,57,KAROL G & Feid & DFZM,single,True,298130.0,1
+58||jhayco,58,JHAYCO,album,False,287586.0,29
+69||nicky jam,69,Nicky Jam & Feid,single,True,221935.0,1
+a 300||jc reyes,A 300,JC Reyes & Pedro Calderon,single,False,169208.0,1
+a new star (2 0 2 4)||rels b,a new star (2 0 2 4),Rels B,album,True,142235.0,13
+acho pr||bad bunny,ACHO PR,Bad Bunny,album,True,359647.0,22
+acróstico||shakira,Acróstico,Shakira,single,False,170785.0,1
+adivino||myke towers,ADIVINO,Myke Towers & Bad Bunny,single,True,278644.0,1
+akureyri||aitana,Akureyri,Aitana & Sebastian Yatra,single,False,194400.0,1
+alakran||feid,ALAKRAN,Feid,album,False,90613.0,10
+alegría||tiago pzk,Alegría,Tiago PZK,album,False,165054.0,14
+all i want for christmas is you||mariah carey,All I Want for Christmas Is You,Mariah Carey,album,False,241106.0,10
+alucin||eugenio esquivel,Alucin,Eugenio Esquivel & Grupo Marca Registrada & Sebastian Esquivel,single,True,197114.0,1
+amanece||anuel aa,Amanece,Anuel AA & Haze,single,False,190004.0,1
+amaneció||quevedo,AMANECIÓ,Quevedo,album,False,255333.0,18
+amar de nuevo||rauw alejandro,Amar De Nuevo,Rauw Alejandro,album,True,268042.0,18
+amargura||karol g,AMARGURA,KAROL G,album,True,170480.0,17
+andando||morad,Andando,Morad,album,True,261713.0,19
+antes||rvfv,Antes,Rvfv & Edu García,single,False,153684.0,1
+antidepresivos||saiko,Antidepresivos,Saiko,single,False,145384.0,1
+apaga el cel||floyymenor,APAGA EL CEL,FloyyMenor & Lewis Somes,single,True,184806.0,1
+apt.||rosé,APT.,ROSÉ & Bruno Mars,single,False,169917.0,1
+aqyne||aitana,AQYNE,Aitana,album,False,181426.0,15
+arena y sal||omar montes,Arena y Sal,Omar Montes & Saiko & Tunvao,single,False,174415.0,1
+arranca (feat. omega)||becky g,Arranca (feat. Omega),Becky G & Omega,single,False,166529.0,1
+asi es la vida||enrique iglesias,ASI ES LA VIDA,Enrique Iglesias & Maria Becerra,single,False,172095.0,1
+attitude (feat. charlie wilson & cash cobain)||don toliver,ATTITUDE (FEAT. CHARLIE WILSON & CASH COBAIN),Don Toliver,album,True,161053.0,16
+aunque llegue otro (feat. jay wheeler)||myke towers,AUNQUE LLEGUE OTRO (feat. Jay Wheeler),Myke Towers,album,True,197800.0,20
+ayer y hoy||mora,AYER Y HOY,Mora,album,True,317016.0,15
+ayer||dellafuente,Ayer,DELLAFUENTE,album,False,155700.0,10
+baby hello||rauw alejandro,BABY HELLO,Rauw Alejandro,album,True,222461.0,14
+baby nueva||bad bunny,BABY NUEVA,Bad Bunny,album,True,240773.0,22
+bad boy||chris jedi,BAD BOY,Chris Jedi & Gaby Music & Dei V,single,True,235146.0,1
+badgyal||saiko,BADGYAL,SAIKO,album,True,253962.0,16
+bailando bachata||chayanne,Bailando Bachata,Chayanne,album,False,170809.0,9
+baja pa' acá||rauw alejandro,Baja Pa' Acá,Rauw Alejandro,album,True,200000.0,18
+bandidona||saiko,Bandidona,Saiko,single,False,160941.0,1
+bandit||don toliver,BANDIT,Don Toliver,album,True,147706.0,16
+barro||duki,Barro,Duki,single,False,201052.0,1
+baticano||bad bunny,BATICANO,Bad Bunny,album,True,256000.0,22
+bby boo - remix||izaak,BBY BOO - REMIX,iZaak & Jhayco & Anuel AA,single,True,275862.0,3
+beautiful things||benson boone,Beautiful Things,Benson Boone,album,False,180304.0,15
+bendecido||eladio carrion,Bendecido,Eladio Carrion,album,True,142736.0,17
+"besame (feat. tiago pzk, khea & neo pistea) - remix||bhavi","BESAME (feat. Tiago PZK, Khea & Neo Pistea) - Remix",Bhavi & Seven Kayne & Milo j,single,True,284308.0,1
+besitos bb 2.0||el perla,Besitos BB 2.0,El Perla & Omar Montes & SAIKO,single,True,233693.0,1
+beso prohibido||beny jr,Beso Prohibido,Beny Jr,album,False,152866.0,14
+besos (with kidd keo & neelo)||swaggglock,BESOS (with Kidd Keo & Neelo),SwaggGlock & Kidd Keo & Neelo,single,True,172852.0,1
+beso||rosalía,BESO,ROSALÍA & Rauw Alejandro,single,False,194543.0,3
+birds of a feather||billie eilish,BIRDS OF A FEATHER,Billie Eilish,album,False,210373.0,10
+boreal||saiko,BOREAL,SAIKO,album,False,165210.0,16
+brindis||duki,Brindis,Duki,album,True,180750.0,15
+bubalu||feid,BUBALU,Feid,album,False,228253.0,15
+buenas noches||quevedo,BUENAS NOCHES,Quevedo,album,False,238883.0,18
+buenas||quevedo,Buenas,Quevedo & Saiko,single,False,192954.0,1
+buscando money||twenty six,Buscando Money,TWENTY SIX & Tayson Kryss,single,False,150000.0,2
+buscarte lejos||duki,Buscarte Lejos,Duki,album,False,194447.0,15
+caché||myke towers,CACHÉ,Myke Towers,album,True,196906.0,20
+cafe malibú||sech,Cafe Malibú,Sech & Mora & Saiko,single,True,260307.0,1
+call me maybe||duki,CALL ME MAYBE,Duki,single,False,222401.0,1
+cangrinaje||cruz cafuné,Cangrinaje,Cruz Cafuné,album,True,211765.0,23
+capri sun||b10,Capri Sun,B10 & Kilvertz,single,False,168727.0,1
+carita triste||ana mena,CARITA TRISTE,Ana Mena & Emilia,single,False,175296.0,1
+cartera & tacos||myke towers,CARTERA & TACOS,Myke Towers,album,True,129932.0,23
+casanova||soolking,Casanova,Soolking & Lola Indigo & Rvfv,single,False,243806.0,1
+caserio||yandel,Caserio,Yandel & SAIKO,single,True,189524.0,1
+caída del cielo <3||rels b,caída del cielo <3,Rels B,album,True,133220.0,13
+celine (with kidd keo)||ghost killer track,Celine (with Kidd Keo),Ghost Killer Track & Kidd Keo,single,False,176017.0,1
+cha cha cha||käärijä,Cha Cha Cha,Käärijä,single,False,175161.0,1
+chapiadora.com||quevedo,CHAPIADORA.COM,Quevedo,album,False,197418.0,18
+chihiro||billie eilish,CHIHIRO,Billie Eilish,album,False,303440.0,10
+chorrito pa las animas||feid,CHORRITO PA LAS ANIMAS,Feid,single,True,168133.0,6
+chula||jc reyes,CHULA,JC Reyes,single,False,152842.0,1
+chulo pt.2||bad gyal,Chulo pt.2,Bad Gyal & Tokischa & Young Miko,single,True,219333.0,1
+cine 🚬||duki,Cine 🚬,Duki,album,True,142957.0,15
+classy 101||feid,Classy 101,Feid & Young Miko,single,True,195986.0,1
+clavaito||chanel,Clavaito,Chanel & Abraham Mateo,single,False,162740.0,1
+coco chanel||eladio carrion,Coco Chanel,Eladio Carrion,album,True,208125.0,18
+coco loco||maluma,COCO LOCO,Maluma,album,False,166734.0,25
+cohete||shakira,Cohete,Shakira,album,False,172503.0,17
+colmillo||tainy,COLMILLO,Tainy,album,True,265999.0,20
+columbia||quevedo,Columbia,Quevedo,single,False,186000.0,1
+cometa halley||saiko,COMETA HALLEY,SAIKO,album,True,230549.0,16
+committed||rauw alejandro,Committed,Rauw Alejandro,album,True,159344.0,18
+como camarón||estopa,Como Camarón,Estopa,album,False,202026.0,12
+como suenan las estrellas||saiko,COMO SUENAN LAS ESTRELLAS,SAIKO,album,False,138677.0,16
+competencia||myke towers,COMPETENCIA,Myke Towers,album,True,190826.0,20
+comuna 3||jc reyes,COMUNA 3,JC Reyes & The Rudeboyz,single,False,154128.0,1
+conexión||cano,Conexión,Cano,album,False,188160.0,10
+constelación||duki,Constelación,Duki,album,False,200631.0,15
+contigo (with tiësto)||karol g,CONTIGO (with Tiësto),KAROL G & Tiësto,single,False,192786.0,1
+copa vacía||shakira,Copa Vacía,Shakira & Manuel Turizo,single,False,173547.0,1
+corazón roto - remix||brray,Corazón Roto - Remix,Brray & Jhayco & Ryan Castro,single,True,275040.0,1
+corazón roto pt. 3||brray,Corazón Roto pt. 3,Brray & Anuel AA & Chencho Corleone,single,True,348400.0,1
+corazón vacío||maria becerra,CORAZÓN VACÍO,Maria Becerra,single,False,160535.0,1
+corleone||saiko,CORLEONE,Saiko,album,False,192000.0,7
+cosa nuestra||rauw alejandro,Cosa Nuestra,Rauw Alejandro,album,True,260454.0,18
+cosas pendientes||maluma,Cosas Pendientes,Maluma,single,False,184462.0,1
+cosas que no te dije||saiko,COSAS QUE NO TE DIJE,Saiko,single,False,224725.0,1
+cosmeticos||myke towers,COSMETICOS,Myke Towers,album,True,141862.0,23
+cruel summer||taylor swift,Cruel Summer,Taylor Swift,album,False,178426.0,18
+crush||sky rompiendo,CRUSH,Sky Rompiendo & Dei V,single,False,233333.0,1
+cuando te vi | crossover #5||big one,Cuando Te Vi | CROSSOVER #5,Big One & Maria Becerra & Trueno,single,True,218400.0,1
+cupido||engel montaz,Cupido,Engel Montaz & Kuv507 & Latinnites Music,single,False,215000.0,1
+cupido||tini,Cupido,TINI,album,False,174369.0,14
+cybertruck||bad bunny,CYBERTRUCK,Bad Bunny,album,True,191959.0,22
+cómo te atreves||morat,Cómo Te Atreves,Morat,album,False,240560.0,12
+córcega||mora,CÓRCEGA,Mora,album,True,189001.0,15
+cúrame||rauw alejandro,Cúrame,Rauw Alejandro,album,True,164705.0,14
+dararí||aitana,Dararí,Aitana,album,False,170346.0,15
+de plastilina||lola indigo,DE PLASTILINA,Lola Indigo & Pepe y Vizio,single,False,209533.0,1
+degenere 👑 (feat. benny blanco)||myke towers,DEGENERE 👑 (feat. benny blanco),Myke Towers,album,True,130880.0,30
+demo #5: nostalgia - spanglish version||flowgpt,DEMO #5: nostalgIA - Spanglish Version,FlowGPT,single,True,220405.0,1
+deportivo||blessd,DEPORTIVO,Blessd & Anuel AA,single,True,218701.0,1
+desataaa||ovy on the drums,DESATAAA,Ovy On The Drums & Myke Towers & SAIKO,single,True,197383.0,1
+despechá||rosalía,DESPECHÁ,ROSALÍA,album,False,156787.0,24
+después de la 1||cris mj,Después De La 1,Cris Mj & FloyyMenor,single,True,177600.0,2
+desquite||feid,DESQUITE,Feid,album,False,133546.0,10
+detrás del dj||rels b,Detrás del DJ,Rels B,album,True,119354.0,13
+diabla||los diozes,DIABLA,Los Diozes,album,True,217945.0,8
+diablita (feat. yovngchimi)||myke towers,DIABLITA (feat. YOVNGCHIMI),Myke Towers,album,True,185960.0,20
+diabólica||cris mj,Diabólica,Cris Mj,album,True,192000.0,17
+diamonds||mora,DIAMONDS,Mora,album,True,193367.0,15
+dicelo||lianet rivero,Dicelo,Lianet Rivero & Lia & Gatillo,single,False,153563.0,1
+die with a smile||lady gaga,Die With A Smile,Lady Gaga & Bruno Mars,single,False,251667.0,1
+diluvio||rauw alejandro,DILUVIO,Rauw Alejandro,album,True,197052.0,14
+dinero y fama (feat. omar montes)||myke towers,DINERO y FAMA (feat. Omar Montes),Myke Towers,album,True,215946.0,20
+dios #1||cruz cafuné,Dios #1,Cruz Cafuné,album,True,200125.0,23
+do it 4 th€ gram||cruz cafuné,do it 4 th€ gram,Cruz Cafuné,single,True,150582.0,6
+doblexxó||j balvin,Doblexxó,J Balvin,album,True,176720.0,15
+don't lie||duki,don't liE,Duki,album,False,213892.0,14
+donde se aprende a querer?||mora,DONDE SE APRENDE A QUERER?,Mora,album,False,144427.0,15
+dubai||trueno,DUBAI,Trueno & Beny Jr,single,False,146000.0,1
+duro de verdad pt.2||los sufridos,Duro De Verdad pt.2,Los Sufridos & Bad Gyal,single,False,204303.0,1
+duro||quevedo,DURO,Quevedo,single,False,162204.0,1
+déjame entrar||rauw alejandro,Déjame Entrar,Rauw Alejandro,album,True,254705.0,18
+el chacal||mora,EL CHACAL,Mora,album,True,197787.0,15
+el cielo||sky rompiendo,El Cielo,Sky Rompiendo & Feid & Myke Towers,single,True,191320.0,1
+el condenao||lola indigo,EL CONDENAO,Lola Indigo,album,False,144829.0,7
+el conjuntito||el bobe,El Conjuntito,El Bobe & Omar Montes,single,False,158711.0,1
+el destello||juanjo bona,El Destello,Juanjo Bona & Martin Urrutia,single,False,160684.0,1
+el estribillo||quevedo,EL ESTRIBILLO,Quevedo,album,False,161444.0,18
+el fin del mundo||la la love you,El Fin del Mundo,La La Love You,album,False,188093.0,18
+el jefe||shakira,El Jefe,Shakira & Fuerza Regida,single,True,170297.0,1
+el malo||eladio carrion,El Malo,Eladio Carrion,album,False,209655.0,17
+el mambo||kiko rivera,El Mambo,Kiko Rivera,single,False,129845.0,1
+el merengue||marshmello,El Merengue,Marshmello,album,False,189668.0,11
+el pantalon - rumbas||omar montes,EL PANTALON - RUMBAS,Omar Montes,album,False,193066.0,11
+el patio||pepe y vizio,El Patio,Pepe y Vizio & Delaossa & KIDDO,single,False,232645.0,1
+el tonto||lola indigo,EL TONTO,Lola Indigo,album,False,187986.0,11
+ella baila sola||eslabon armado,Ella Baila Sola,Eslabon Armado,album,False,165671.0,16
+empelotica||lenny tavárez,EMPELOTICA,Lenny Tavárez & Feid,single,True,190322.0,1
+emrata||myke towers,EMRATA,Myke Towers,album,True,225507.0,23
+en to lao||haze,En To Lao,Haze & Jhayco,single,True,195033.0,1
+enamórate||nicki nicole,Enamórate,Nicki Nicole & Bad Gyal,single,False,147785.0,1
+eroticaaaaaaa||gonzy,EROTICAAAAAAA,Gonzy,album,True,169666.0,18
+es un secreto||plan b,Es un Secreto,Plan B,album,False,192120.0,15
+escriurem||chiara oliver,Escriurem,Chiara Oliver & Martin Urrutia,single,False,189146.0,1
+eskeleto||saiko,ESKELETO,SAIKO,album,True,279893.0,16
+espectacular||sky rompiendo,Espectacular,Sky Rompiendo & Rauw Alejandro,single,False,185739.0,1
+espresso martini||rauw alejandro,Espresso Martini,Rauw Alejandro,album,True,191219.0,18
+espresso||sabrina carpenter,Espresso,Sabrina Carpenter,single,True,175459.0,1
+europapa||joost,Europapa,Joost,single,False,160218.0,2
+eva longoria||ozuna,Eva Longoria,Ozuna,album,False,199850.0,7
+extasisssssss||saiko,Extasisssssss,Saiko,album,False,116666.0,7
+falsos recuerdos||abraham mateo,Falsos Recuerdos,Abraham Mateo & Omar Montes,single,False,191414.0,1
+fantasías||mora,FANTASÍAS,Mora,album,True,191847.0,15
+fardos||jc reyes,FARDOS,JC Reyes & De La Ghetto,single,False,183335.0,1
+fecha - intro extended||renzo pianciola,Fecha - Intro Extended,Renzo Pianciola,single,False,189802.0,1
+fecha||feid,Fecha,Feid & Yandel,single,True,188600.0,5
+feliz navidad||josé feliciano,Feliz Navidad,José Feliciano,album,False,182066.0,15
+feliz navidad||saiko,Feliz Navidad,Saiko,single,False,218282.0,3
+ferxxo 151||feid,FERXXO 151,Feid & ICON,single,False,195653.0,1
+ferxxo 30||feid,FERXXO 30,Feid,album,False,173760.0,16
+ferxxo edition||feid,FERXXO EDITION,Feid,album,False,161746.0,15
+figo||dellafuente,Figo,DELLAFUENTE & Morad,single,False,184565.0,6
+finales de agosto||saiko,FINALES DE AGOSTO,SAIKO,album,False,177034.0,16
+fina||bad bunny,FINA,Bad Bunny,album,True,216327.0,22
+flow violento - remix||yosoyplex,Flow Violento - Remix,YoSoyPlex & Ruven,single,True,166533.0,1
+flowers||miley cyrus,Flowers,Miley Cyrus,album,False,200600.0,13
+"flowhot (feat. arcángel, de la ghetto, randy)||the academy: segunda misión","FLOWHOT (feat. Arcángel, De La Ghetto, Randy)",The Academy: Segunda Misión & Sech & Dalex,album,True,233099.0,9
+fortnight (feat. post malone)||taylor swift,Fortnight (feat. Post Malone),Taylor Swift,album,False,228965.0,16
+fosforito||dellafuente,Fosforito,DELLAFUENTE,album,False,178782.0,10
+friki||gonzy,FRIKI,Gonzy,single,True,189066.0,1
+fruto||bizarrap,Fruto,Bizarrap & Milo j,single,False,132294.0,5
+frío||myke towers,FRÍO,Myke Towers,album,True,160373.0,20
+"fé, cojones y paciencia||eladio carrion","Fé, Cojones y Paciencia",Eladio Carrion,album,True,190243.0,17
+g-wa||zheus,G-WA,ZHEUS,single,True,116107.0,1
+gangster (pqfnedg)||ovy on the drums,GANGSTER (PQFNEDG),Ovy On The Drums & Quevedo & Yandel,single,True,215470.0,1
+gangsters y pistolas||feid,GANGSTERS Y PISTOLAS,Feid,album,False,170693.0,15
+gata only (mashup)||dj agus lima,Gata Only (Mashup),Dj Agus Lima,album,False,215400.0,9
+gata only||floyymenor,Gata Only,FloyyMenor & Cris Mj,single,True,222000.0,1
+gatita gangster||karol g,GATITA GANGSTER,KAROL G,album,True,170920.0,9
+gatitas sandungueras vol.1||alvaro diaz,GATITAS SANDUNGUERAS VOL.1,Alvaro Diaz,album,False,131853.0,20
+gitana (feat. bryartz)||pablo chill-e,Gitana (feat. Bryartz),Pablo Chill-E,album,True,221714.0,8
+goteras||omar montes,Goteras,Omar Montes & JC Reyes,single,False,216450.0,1
+gracias por nada||bad bunny,GRACIAS POR NADA,Bad Bunny,album,True,177450.0,22
+gran día||mau y ricky,Gran Día,Mau y Ricky & Guaynaa,single,False,193840.0,1
+gran vía||quevedo,GRAN VÍA,Quevedo,album,False,213528.0,18
+guay||ozuna,Guay,Ozuna & Bad Gyal,single,False,210788.0,1
+hablame claro||yandel,Hablame Claro,Yandel & Feid,single,True,154969.0,1
+hala madrid ...y nada más||real madrid,Hala Madrid ...y nada más,Real Madrid,single,False,177000.0,1
+halo||quevedo,HALO,Quevedo,album,False,181261.0,18
+hardaway||duki,Hardaway,Duki,album,True,216432.0,15
+hasta olvidarte||mau y ricky,Hasta Olvidarte,Mau y Ricky,album,False,188862.0,15
+hay lupita||lomiiel,HAY LUPITA,Lomiiel,single,False,105836.0,1
+hay lupita||megan koffe,Hay Lupita,Megan Koffe,single,True,108855.0,1
+haz lo que quieras conmigo||walls,haz lo que quieras conmigo,Walls,single,False,208603.0,1
+headshot||anuel aa,Headshot,Anuel AA,single,True,409259.0,1
+heavy is the crown||linkin park,Heavy Is the Crown,Linkin Park,single,False,167012.0,2
+heavyweight||eladio carrion,Heavyweight,Eladio Carrion,single,True,164776.0,5
+hermosa casualidad||sen senra,Hermosa Casualidad,Sen Senra & Aitana,single,False,205779.0,1
+hey bb||saiko,HEY BB,SAIKO,album,False,163701.0,16
+hey lil mama||eladio carrion,Hey Lil Mama,Eladio Carrion,album,False,216338.0,17
+hey mor||ozuna,Hey Mor,Ozuna,album,False,196600.0,18
+hibiki||bad bunny,HIBIKI,Bad Bunny,album,True,208000.0,22
+historias por contar||operación triunfo 2023,Historias Por Contar,Operación Triunfo 2023,single,False,192042.0,1
+holanda||jhayco,Holanda,Jhayco,single,True,231693.0,1
+holly jolly christmas||michael bublé,Holly Jolly Christmas,Michael Bublé,album,False,119786.0,16
+houdini||dua lipa,Houdini,Dua Lipa,single,False,185917.0,1
+hoy||valentino merlo,Hoy,Valentino Merlo & The La Planta,single,False,198495.0,1
+i can do it with a broken heart||taylor swift,I Can Do It With a Broken Heart,Taylor Swift,album,True,218004.0,16
+i like the way you kiss me||artemas,i like the way you kiss me,Artemas,single,False,142514.0,1
+ia||clarent,IA,Clarent,single,True,171428.0,1
+iguales||quevedo,IGUALES,Quevedo,album,False,183316.0,18
+il capo||rauw alejandro,IL Capo,Rauw Alejandro,album,True,249599.0,18
+imagínate||danny ocean,Imagínate,Danny Ocean & Kapo,single,True,170365.0,1
+imperio||duki,Imperio,Duki,album,True,168711.0,15
+it's beginning to look a lot like christmas||michael bublé,It's Beginning to Look a Lot like Christmas,Michael Bublé,album,False,207199.0,21
+it's the most wonderful time of the year||andy williams,It's the Most Wonderful Time of the Year,Andy Williams,album,False,151000.0,12
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso","Japoni (feat. Camin, Moncho Chavea, Jthyago & Samueliyo Baby)",Oscar el Ruso & Samuel G & Omar Montes,single,False,248004.0,1
+jingle bell rock||bobby helms,Jingle Bell Rock,Bobby Helms,single,False,130973.0,2
+k-pop||travis scott,K-POP,Travis Scott & Bad Bunny & The Weeknd,single,True,185220.0,1
+kassandra||quevedo,KASSANDRA,Quevedo,album,False,183172.0,18
+khé?||rauw alejandro,Khé?,Rauw Alejandro,album,False,206066.0,18
+ktm||jhayco,KTM,Jhayco & Bryant Myers & Luar La L,single,True,366760.0,1
+la 125||quevedo,LA 125,Quevedo,album,False,194286.0,18
+la baby||brytiago,La Baby,Brytiago,single,True,161333.0,1
+la baby||tainy,LA BABY,Tainy,album,False,182857.0,19
+la bachata||manuel turizo,La Bachata,Manuel Turizo,album,False,162637.0,15
+la bebe - remix||yng lvcas,La Bebe - Remix,Yng Lvcas & Peso Pluma,single,True,234352.0,2
+la canción feliz del disco||eladio carrion,La Canción Feliz Del Disco,Eladio Carrion,album,True,173524.0,17
+la capi||myke towers,LA CAPI,Myke Towers,album,True,202360.0,23
+la falda||myke towers,LA FALDA,Myke Towers,album,True,174229.0,23
+la fiesta||pedro capó,La Fiesta,Pedro Capó,album,False,201044.0,10
+la gata bajo la lluvia||naiara,La Gata Bajo La Lluvia,Naiara,single,False,164678.0,1
+la inocente||mora,LA INOCENTE,Mora,album,True,202173.0,15
+la jumpa||arcángel,La Jumpa,Arcángel,album,True,255693.0,18
+la marina sta morena||figa flawas,LA MARINA STA MORENA,Figa Flawas,single,False,131332.0,1
+la nena||lyanno,LA NENA,Lyanno & Rauw Alejandro,single,True,200040.0,1
+la noia||angelina mango,la noia,Angelina Mango,single,False,189124.0,1
+la ranger (feat. myke towers)||the academy: segunda misión,LA RANGER (feat. Myke Towers),The Academy: Segunda Misión & Justin Quiles & Lenny Tavárez,album,True,229738.0,9
+la raíz d€l mal||cruz cafuné,la raíz d€l mal,Cruz Cafuné,single,True,133767.0,6
+la reina||lola indigo,LA REINA,Lola Indigo,single,False,150000.0,1
+la rijana||saiko,LA RIJANA,SAIKO,album,False,137172.0,16
+la rizos [dime si le comento a la pura]||las 2k,La Rizos [Dime Si Le Comento a la Pura],Las 2K & Chardo Chardemio & Melody Records International,single,False,218119.0,1
+la roja baila - himno oficial de la selección española||sergio ramos,La roja baila - Himno oficial de la selección española,Sergio Ramos & Niña Pastori & RedOne,single,False,235384.0,1
+la sevillana - sevillanas||omar montes,LA SEVILLANA - SEVILLANAS,Omar Montes,album,False,220360.0,11
+la sevillana||omar montes,LA SEVILLANA,Omar Montes,single,False,220346.0,1
+la torre picasso||arde bogotá,La Torre Picasso,Arde Bogotá,single,False,484573.0,1
+la vida sin ti||rels b,La Vida Sin Ti,Rels B,album,False,164470.0,13
+la vuelta||feid,LA VUELTA,Feid,album,False,121920.0,10
+la última||quevedo,LA ÚLTIMA,Quevedo,single,False,170322.0,1
+la_original.mp3||emilia,La_Original.mp3,Emilia,album,False,140625.0,13
+lady madrizzz||céro,lady madrizZz,céro,single,False,131020.0,1
+laguna||mora,LAGUNA,Mora,album,True,246593.0,15
+lala||myke towers,LALA,Myke Towers,album,True,197920.0,23
+las babys||aitana,LAS BABYS,Aitana,single,True,153827.0,1
+las bratz (remix)||aissa,Las Bratz (Remix),Aissa & JC Reyes & Saiko,single,True,444631.0,1
+last christmas - single version||wham!,Last Christmas - Single Version,Wham!,album,False,265960.0,16
+latte (feat. maria becerra)||the academy: segunda misión,LATTE (feat. Maria Becerra),The Academy: Segunda Misión & Sech & Dalex,album,True,260534.0,9
+let it snow! let it snow! let it snow! (with the b. swanson quartet)||frank sinatra,Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet),Frank Sinatra,album,False,155453.0,14
+let it snow! let it snow! let it snow!||dean martin,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,album,False,117146.0,12
+like i can (feat. aitana)||sam smith,Like I Can (feat. Aitana),Sam Smith & Aitana,single,False,166707.0,1
+lo que no ves de mí||juanjo bona,Lo que no ves de mí,Juanjo Bona,single,False,144000.0,1
+lo que tiene||morad,Lo Que Tiene,Morad & Beny Jr & Rvfv,single,False,259200.0,1
+lokita||mora,LOKITA,Mora,album,True,154154.0,15
+lollipop||darell,Lollipop,Darell,album,True,199946.0,18
+los del espacio||lit killah,Los del Espacio,LIT killah,single,False,338000.0,1
+los días contados||quevedo,LOS DÍAS CONTADOS,Quevedo,album,False,161943.0,18
+los pits||bad bunny,LOS PITS,Bad Bunny,album,True,250851.0,22
+los ángeles||aitana,Los Ángeles,Aitana,single,False,158483.0,1
+luces de tecno||feid,LUCES DE TECNO,Feid,album,False,164293.0,16
+luchas mentales||eladio carrion,Luchas Mentales,Eladio Carrion,album,False,166835.0,17
+luna llena||beny jr,Luna llena,Beny Jr,album,False,169846.0,13
+luna||feid,LUNA,Feid,album,False,196800.0,10
+luna||saiko,LUNA,SAIKO,album,False,240923.0,16
+lunch||billie eilish,LUNCH,Billie Eilish,album,False,179586.0,10
+m.a.i||milo j,M.A.I,Milo j,album,False,184027.0,10
+ma meilleure ennemie (from the series arcane league of legends)||stromae,Ma Meilleure Ennemie (from the series Arcane League of Legends),Stromae & Pomme & Arcane,single,False,147973.0,1
+madrid city||ana mena,Madrid City,Ana Mena,single,False,172727.0,1
+mal de amores||natos y waor,Mal de amores,Natos y Waor & Israel B,single,False,255071.0,1
+mala suerte||lola indigo,MALA SUERTE,Lola Indigo & DELLAFUENTE,single,False,215142.0,1
+malicia||dellafuente,Malicia,DELLAFUENTE,album,False,177500.0,10
+mama's boy||eladio carrion,Mama's Boy,Eladio Carrion,album,False,222272.0,17
+mamasota||manuel turizo,Mamasota,Manuel Turizo & Yandel,single,False,216424.0,1
+mami chula||jhayco,Mami Chula,Jhayco & Quevedo,single,False,220600.0,1
+mamichula - con nicki nicole||trueno,Mamichula - con Nicki Nicole,Trueno,album,False,219201.0,10
+manos rotas||dellafuente,Manos Rotas,DELLAFUENTE & Morad,single,False,168594.0,1
+maquillaje - remix||refracted arg,Maquillaje - Remix,refracted arg,album,False,207342.0,7
+maquillaje - remix||renn,Maquillaje - Remix,Renn & Myke Towers & Nio Garcia,single,True,286283.0,1
+maquillaje||renn,Maquillaje,Renn & Yexel,single,True,211969.0,1
+marea||mora,MAREA,Mora,album,True,148082.0,15
+martini||dei v,Martini,Dei V,album,True,164365.0,16
+me has invitado a bailar||dani fernández,Me has invitado a bailar,Dani Fernández,single,False,192906.0,1
+media luna||mora,MEDIA LUNA,Mora,album,False,134948.0,15
+mejor así||myke towers,MEJOR ASÍ,Myke Towers,album,True,219480.0,20
+memorias||mora,MEMORIAS,Mora,album,False,228750.0,15
+mencionar||eladio carrion,Mencionar,Eladio Carrion,album,False,141818.0,17
+mercedes carota||bad bunny,MERCEDES CAROTA,Bad Bunny,album,True,202635.0,22
+mercho||lil cake,MERCHO,LiL CaKe & Migrantes,single,False,161451.0,1
+mi cuarto||tiago pzk,Mi Cuarto,Tiago PZK & Rels B,single,False,131688.0,1
+mi droga||myke towers,MI DROGA,Myke Towers,album,True,163240.0,23
+mi ex tenía razón||karol g,MI EX TENÍA RAZÓN,KAROL G,album,False,154374.0,9
+mi lova||bad gyal,Mi Lova,Bad Gyal & Myke Towers,single,True,220173.0,1
+mi luz (ft. rels b)||rvfv,Mi Luz (ft. Rels B),Rvfv,album,False,168000.0,15
+mi nena remix||maikel delacalle,Mi Nena Remix,Maikel Delacalle & Quevedo,single,False,220000.0,1
+miamor||aitana,miamor,Aitana & Rels B,single,False,159360.0,1
+mientras me curo del cora||karol g,MIENTRAS ME CURO DEL CORA,KAROL G,album,False,164386.0,17
+mil mujeres||rauw alejandro,Mil Mujeres,Rauw Alejandro,album,True,168922.0,18
+"milo j: bzrp music sessions, vol. 57||bizarrap","Milo J: Bzrp Music Sessions, Vol. 57",Bizarrap & Milo j,single,False,189901.0,1
+"milo j: bzrp music sessions, vol. 57||paul thin","Milo J: Bzrp Music Sessions, Vol. 57",Paul Thin,single,False,153024.0,1
+mirame||blessd,Mirame,Blessd & Ovy On The Drums,single,True,157453.0,1
+mis tías||juanjo bona,Mis Tías,Juanjo Bona,single,False,158400.0,1
+modelito||mora,MODELITO,Mora,album,True,190496.0,14
+mojabi ghost||tainy,MOJABI GHOST,Tainy,album,True,232131.0,19
+monaco||bad bunny,MONACO,Bad Bunny,album,True,267194.0,22
+mr. moondial||quevedo,MR. MOONDIAL,Quevedo,album,False,165762.0,18
+mr. october||bad bunny,MR. OCTOBER,Bad Bunny,album,True,189258.0,22
+my love||de la ghetto,My Love,De La Ghetto & Quevedo,single,False,214123.0,1
+m€ntiras||cruz cafuné,m€ntiras,Cruz Cafuné,single,True,151841.0,6
+nadie sabe||bad bunny,NADIE SABE,Bad Bunny,album,True,379058.0,22
+nana del hilo rojo||saiko,NANA DEL HILO ROJO,SAIKO,album,False,163893.0,16
+narcotics (with bryant myers)||dei v,Narcotics (with Bryant Myers),Dei V & Bryant Myers,single,True,173991.0,1
+"natanael cano: bzrp music sessions, vol. 59||bizarrap","Natanael Cano: Bzrp Music Sessions, Vol. 59",Bizarrap & Natanael Cano,single,True,155888.0,1
+new woman (feat. rosalía)||lisa,New Woman (feat. ROSALÍA),LISA & ROSALÍA,single,False,179789.0,1
+ni me conozco||rauw alejandro,Ni Me Conozco,Rauw Alejandro,album,True,229787.0,18
+niña bonita||feid,Niña Bonita,Feid & Sean Paul,single,False,187653.0,1
+no digas na||feid,No Digas Na,Feid & Yandel,single,False,208386.0,5
+no estuviste en lo malo - remix||morad,No Estuviste En Lo Malo - REMIX,Morad & Beny Jr & DELLAFUENTE,single,False,268320.0,1
+no estuviste en lo malo||morad,No Estuviste En Lo Malo,Morad,album,False,247680.0,19
+no has cambiado||baby rasta,No Has Cambiado,Baby Rasta & Noriel & Hades66,single,True,276404.0,1
+no me quiero casar||bad bunny,NO ME QUIERO CASAR,Bad Bunny,album,True,225654.0,22
+no pienso llamar||soge culebra,NO PIENSO LLAMAR,Soge Culebra,album,False,198352.0,13
+no soy eterno||bizarrap,No soy Eterno,Bizarrap & Milo j,single,False,151468.0,5
+no te quieren conmigo - remix||gaby music,No Te Quieren Conmigo - Remix,Gaby Music & Anuel AA & Luar La L,single,False,328226.0,1
+no te quieren conmigo||gaby music,No Te Quieren Conmigo,Gaby Music & Lunay & Luar La L,single,False,252040.0,1
+no_se_ve.mp3||emilia,No_se_ve.mp3,Emilia & LUDMILLA & ZECCA,single,True,203636.0,1
+nochentera||vicco,Nochentera,Vicco,single,False,202184.0,1
+noemú||quevedo,NOEMÚ,Quevedo,album,False,206910.0,18
+nueva era||duki,Nueva Era,Duki,album,True,217547.0,15
+número telefónico||saiko,NÚMERO TELEFÓNICO,SAIKO,album,True,190000.0,16
+oa||anuel aa,OA,Anuel AA & Quevedo & Maluma,single,True,235200.0,1
+obvio||myke towers,OBVIO,Myke Towers,album,True,162447.0,23
+offline||young miko,offline,Young Miko,album,True,201935.0,16
+ohnana||kapo,Ohnana,Kapo,single,False,156577.0,1
+omega (feat. ralphie choo)||rosalía,Omega (feat. Ralphie Choo),ROSALÍA,single,False,169500.0,1
+orgullosa de papá||cano,Orgullosa De Papá,Cano,album,False,174174.0,10
+otra noche (feat. darell)||myke towers,OTRA NOCHE (feat. Darell),Myke Towers,album,True,224120.0,20
+otra noche||myke towers,OTRA NOCHE,Myke Towers & Darell,single,True,224120.0,1
+otra oportunidad||myke towers,OTRA OPORTUNIDAD,Myke Towers,album,True,169026.0,20
+otro round||myke towers,OTRO ROUND,Myke Towers,album,True,134131.0,23
+oye bb||omar montes,Oye BB,Omar Montes & Nicky Jam,single,False,147662.0,1
+pa' la vuelta||eladio carrion,PA' LA VUELTA,Eladio Carrion & Morad,single,True,224041.0,1
+pacto (feat. bryant myers & dei v) - remix||jay wheeler,Pacto (feat. Bryant Myers & Dei V) - Remix,Jay Wheeler & Anuel AA & Hades66,single,True,346000.0,1
+pacto (feat. luar la l)||jay wheeler,Pacto (feat. Luar La L),Jay Wheeler,album,True,284021.0,9
+pasajero||mora,PASAJERO,Mora,album,False,149538.0,15
+pasaporte||rauw alejandro,Pasaporte,Rauw Alejandro & Mr. Naisgai,single,False,265119.0,1
+pasiempre||tainy,PASIEMPRE,Tainy,album,True,355795.0,19
+passoa||jhayco,Passoa,JHAYCO & Kapo,single,False,309280.0,1
+paz||morad,Paz,Morad,album,False,186000.0,19
+pedro||jaxomy,Pedro,Jaxomy & Agatino Romero & Raffaella Carrà,single,False,144846.0,1
+peligrosa||floyymenor,PELIGROSA,FloyyMenor,album,True,134930.0,7
+penas de antaño||bizarrap,Penas de Antaño,Bizarrap & Milo j,single,False,201272.0,5
+perdió este culo||bad gyal,Perdió Este Culo,Bad Gyal,album,True,159253.0,15
+perreo lento||chris jedi,PERREO LENTO,Chris Jedi & Gaby Music & Dei V,single,True,156640.0,5
+perro negro||bad bunny,PERRO NEGRO,Bad Bunny,album,True,162767.0,22
+perros&gata$||nicki nicole,PERROS&GATA$,Nicki Nicole & SAIKO,single,False,179612.0,1
+"peso pluma: bzrp music sessions, vol. 55||bizarrap","Peso Pluma: Bzrp Music Sessions, Vol. 55",Bizarrap & Peso Pluma,single,True,188361.0,1
+pide||mora,PIDE,Mora,album,True,207903.0,15
+piribiri||jc reyes,PIRIBIRI,JC Reyes & Pedro Calderon,single,False,176727.0,1
+playa del inglés||quevedo,PLAYA DEL INGLÉS,Quevedo,album,False,237525.0,16
+please please please||sabrina carpenter,Please Please Please,Sabrina Carpenter,single,True,186365.0,2
+polaris - remix||saiko,POLARIS - Remix,Saiko & Feid & Quevedo,single,True,288000.0,1
+polaris||saiko,Polaris,Saiko,single,True,192122.0,3
+por atrás||quevedo,POR ATRÁS,Quevedo,album,False,171685.0,18
+potra salvaje - hard remix||isabel aaiún,Potra Salvaje - Hard Remix,Isabel Aaiún & Fernando Moreno,single,False,342000.0,1
+potra salvaje||isabel aaiún,Potra Salvaje,Isabel Aaiún,album,False,199624.0,10
+privilegios||feid,PRIVILEGIOS,Feid,album,False,185840.0,15
+probemas mentales||jzaeb,Probemas Mentales,JZAEB & Eix,single,True,229151.0,1
+problemas mentales||jzaeb,Problemas Mentales,JZAEB & Eix,single,True,229151.0,1
+provenza||karol g,PROVENZA,KAROL G,album,False,207626.0,17
+"ptazeta: bzrp music sessions, vol. 45||paul thin","Ptazeta: Bzrp Music Sessions, Vol. 45",Paul Thin & RUSLANA,single,False,156973.0,1
+punto g||quevedo,PUNTO G,Quevedo,album,False,151324.0,16
+pólvora||mora,PÓLVORA,Mora,album,True,185326.0,15
+q u e v a s h a c e r h o y ?||omar courtz,Q U E V A S H A C E R H O Y ?,Omar Courtz,album,True,224022.0,17
+qlona||karol g,QLONA,KAROL G,album,True,172797.0,9
+que asco de todo||quevedo,QUE ASCO DE TODO,Quevedo,album,False,190304.0,18
+que me lleve el aire||luis cortés,Que Me Lleve el Aire,Luis Cortés,single,False,170172.0,1
+que te vaya bien||rvfv,Que te vaya bien,Rvfv,single,False,204960.0,1
+quevedo #49 after hour the mixtape||dj saot st,QUEVEDO #49 AFTER HOUR THE MIXTAPE,DJ Saot ST,album,False,120000.0,49
+"quevedo: bzrp music sessions, vol. 52||bizarrap","Quevedo: Bzrp Music Sessions, Vol. 52",Bizarrap & Quevedo,single,False,198937.0,1
+quickie||dei v,Quickie,Dei V,single,True,123673.0,1
+quien es dei v?||dei v,Quien Es Dei V?,Dei V,single,True,162244.0,1
+quizás si quizás no||alvaro diaz,QUIZÁS SI QUIZÁS NO,Alvaro Diaz & Quevedo,single,False,203213.0,1
+quién es dei v?||dei v,Quién es Dei V?,Dei V,album,True,162244.0,16
+qué pasaría...||rauw alejandro,Qué Pasaría...,Rauw Alejandro,album,True,191018.0,18
+qué pecao||manuel turizo,Qué Pecao,Manuel Turizo & Kapo,single,False,230073.0,1
+rang€ rov€r||cruz cafuné,rang€ rov€r,Cruz Cafuné,single,True,117213.0,6
+rapapa||jc reyes,RAPAPA,JC Reyes,single,False,120888.0,6
+rapeadita love||rels b,Rapeadita LOVE,Rels B,album,True,140439.0,13
+rapido (with cris mj)||dei v,Rapido (with Cris Mj),Dei V,album,True,146000.0,16
+rara vez||taiu,Rara Vez,Taiu & Milo j,single,False,128677.0,1
+"rauw alejandro: bzrp music sessions, vol. 56||bizarrap","Rauw Alejandro: Bzrp Music Sessions, Vol. 56",Bizarrap & Rauw Alejandro,single,True,191254.0,1
+razones||ozuna,Razones,Ozuna & Anuel AA & Mambo Kingz,single,False,222727.0,1
+real gangsta love||trueno,REAL GANGSTA LOVE,Trueno,album,True,145342.0,13
+reina||mora,REINA,Mora,album,True,211879.0,15
+remember me||duki,Remember Me,Duki,album,False,170624.0,15
+remix exclusivo||feid,REMIX EXCLUSIVO,Feid,single,True,206946.0,1
+revolú||rauw alejandro,Revolú,Rauw Alejandro,album,True,215511.0,18
+"ride or die, pt. 2 (with villano antillano & tokischa)||sevdaliza","Ride Or Die, Pt. 2 (with Villano Antillano & Tokischa)",Sevdaliza & Villano Antillano & Tokischa,single,True,158728.0,2
+ritmo de medallo||feid,RITMO DE MEDALLO,Feid,album,False,118693.0,15
+ritual||myke towers,RITUAL,Myke Towers,album,True,154432.0,23
+rko||eladio carrion,RKO,Eladio Carrion,album,True,106666.0,17
+rockin' around the christmas tree||brenda lee,Rockin' Around The Christmas Tree,Brenda Lee,album,False,126266.0,12
+rockstar 2.0||duki,RoCKSTAR 2.0,Duki,album,True,173729.0,14
+romero santo||dellafuente,Romero Santo,DELLAFUENTE,album,False,191414.0,10
+rompeolas||martin urrutia,rompeolas,Martin Urrutia,single,False,162519.0,1
+rosas||la oreja de van gogh,Rosas,La Oreja de Van Gogh,album,False,237026.0,12
+rueda||rvfv,RUEDA,Rvfv,album,False,213120.0,20
+rápido||mora,RÁPIDO,Mora,single,True,182857.0,1
+s91||karol g,S91,KAROL G,single,False,173005.0,1
+sangre y fe||cruz cafuné,Sangre y Fe,Cruz Cafuné,album,True,231500.0,23
+santa tell me||ariana grande,Santa Tell Me,Ariana Grande,single,False,204093.0,1
+santa||rvssian,Santa,Rvssian,single,False,193038.0,2
+se fue||rauw alejandro,Se Fue,Rauw Alejandro,album,False,240179.0,18
+se grita||morad,Se Grita,Morad,album,True,259627.0,19
+se me olvida||maisak,SE ME OLVIDA,Maisak & Feid,single,True,225373.0,1
+se pone las nike||cano,Se Pone Las Nike,Cano,album,False,159375.0,10
+se te nota (feat. peso pluma)||myke towers,SE TE NOTA (feat. Peso Pluma),Myke Towers,album,True,190106.0,20
+seda||bad bunny,SEDA,Bad Bunny,album,True,190476.0,22
+sexesexy||mushkaa,SexeSexy,Mushkaa,album,False,232800.0,9
+sexo desenfrenado||myke towers,SEXO DESENFRENADO,Myke Towers,album,True,243360.0,20
+seya||gims,SEYA,GIMS,album,False,188484.0,21
+"shakira: bzrp music sessions, vol. 53||bizarrap","Shakira: Bzrp Music Sessions, Vol. 53",Bizarrap & Shakira,single,False,214945.0,1
+shars 2023||al safir,Shars 2023,Al Safir,single,False,163342.0,1
+shibatto||quevedo,SHIBATTO,Quevedo,album,False,138226.0,18
+si antes te hubiera conocido||karol g,Si Antes Te Hubiera Conocido,KAROL G,single,False,195824.0,1
+si la calle llama - remix||eladio carrion,Si La Calle Llama - Remix,Eladio Carrion,album,True,240000.0,18
+si no es contigo||cris mj,SI NO ES CONTIGO,Cris Mj,single,True,156000.0,1
+si no estás||iñigo quintero,Si No Estás,iñigo quintero,single,False,184061.0,1
+si sabe ferxxo||blessd,SI SABE FERXXO,Blessd,album,True,152500.0,14
+"si si si si (feat. eladio carrion, bryant myers, dei v)||the academy: segunda misión","SI SI SI SI (feat. Eladio Carrion, Bryant Myers, Dei V)",The Academy: Segunda Misión & Justin Quiles & Lenny Tavárez,album,True,241958.0,9
+si te pegas||rauw alejandro,SI TE PEGAS,Rauw Alejandro,album,True,183652.0,14
+sigo enamorau'||eladio carrion,Sigo Enamorau',Eladio Carrion,album,True,194941.0,17
+sin gato (miau!)||rels b,Sin Gato (MIAU!),Rels B,single,False,148800.0,1
+sleigh ride||the ronettes,Sleigh Ride,The Ronettes,album,False,181266.0,15
+snowman||sia,Snowman,Sia,album,False,165900.0,13
+sofi - remix||samueliyo baby,Sofi - Remix,Samueliyo Baby & KEVIN ROLDAN,single,False,171606.0,1
+solita y sueltaaa||rels b,Solita y SueltAAA,Rels B,album,False,155789.0,9
+soltera||shakira,Soltera,Shakira,single,False,214642.0,1
+sonrisa||eladio carrion,Sonrisa,Eladio Carrion,album,True,152380.0,17
+sorry 4 that much||feid,SORRY 4 THAT MUCH,Feid,single,True,207746.0,1
+spanish teteo||rvfv,SPANISH TETEO,Rvfv & Rels B & Omar Montes,single,True,181176.0,1
+sport+ rmx||clarent,Sport+ RMX,Clarent & Myke Towers,single,True,219813.0,1
+star||jc reyes,STAR,JC Reyes,single,False,156000.0,6
+suano||ntg,Suano,NTG & Amenazzy,single,True,137264.0,1
+supernova||saiko,Supernova,Saiko,single,False,190909.0,1
+t'as peur||aya nakamura,T'as peur,Aya Nakamura,album,False,215284.0,15
+tacos gucci||anuel aa,Tacos Gucci,Anuel AA,single,True,207157.0,1
+también||myke towers,TAMBIÉN,Myke Towers,album,True,139546.0,20
+tanta droga||eladio carrion,Tanta Droga,Eladio Carrion,album,True,248878.0,17
+taste||sabrina carpenter,Taste,Sabrina Carpenter,album,False,157279.0,12
+tattoo||loreen,Tattoo,Loreen,single,False,183374.0,1
+te fallé||quevedo,TE FALLÉ,Quevedo,album,False,219460.0,18
+te menti||ozuna,Te Menti,Ozuna & Saiko & Ovy On The Drums,single,False,187129.0,1
+telefono nuevo||bad bunny,TELEFONO NUEVO,Bad Bunny,album,True,354784.0,22
+tengo un plan||key-key,Tengo Un Plan,Key-Key,single,False,189282.0,1
+thalía - remix||cyril kamer,Thalía - Remix,Cyril Kamer & Rvfv & Polimá Westcoast,single,False,230857.0,1
+thalía||cyril kamer,Thalía,Cyril Kamer,single,False,183428.0,1
+the code||nemo,The Code,Nemo,single,False,180141.0,1
+the emptiness machine||linkin park,The Emptiness Machine,Linkin Park,single,True,190427.0,1
+thunder y lightning||bad bunny,THUNDER Y LIGHTNING,Bad Bunny,album,True,217133.0,22
+timeless (with playboi carti)||the weeknd,Timeless (with Playboi Carti),The Weeknd & Playboi Carti,single,True,256000.0,1
+todo contigo||álvaro de luna,Todo Contigo,Álvaro De Luna,single,False,165527.0,1
+todo lit||eladio carrion,Todo Lit,Eladio Carrion,album,True,241951.0,17
+toy en el mic||bizarrap,Toy en el Mic,Bizarrap & Milo j,single,True,137053.0,5
+tqg||karol g,TQG,KAROL G,album,True,197933.0,17
+tqmqa||eladio carrion,TQMQA,Eladio Carrion,single,False,169911.0,1
+tranquila baby||eladio carrion,Tranquila Baby,Eladio Carrion,album,True,128000.0,17
+trato de estar bien||duki,Trato De Estar Bien,Duki,album,False,213408.0,15
+trending remix (with myke towers)||dei v,Trending Remix (with Myke Towers),Dei V,single,True,225154.0,1
+tu ritmo||eladio carrion,Tu Ritmo,Eladio Carrion,album,True,158446.0,17
+tu silueta||diegote,Tu Silueta,Diegote,single,False,170480.0,1
+tu$$i (with dei v)||yovngchimi,TU$$I (with Dei V),YOVNGCHIMI,album,True,163200.0,16
+tuya||rosalía,TUYA,ROSALÍA,single,True,154551.0,1
+tú con él||rauw alejandro,Tú Con Él,Rauw Alejandro,album,False,289131.0,18
+un deseo||mora,UN DESEO,Mora,album,True,218883.0,15
+un desperdicio||rels b,Un Desperdicio,Rels B,album,False,223783.0,13
+un preview||bad bunny,UN PREVIEW,Bad Bunny,album,True,165582.0,22
+un rodeoooo||rels b,Un Rodeoooo,Rels B,album,False,136082.0,9
+un x100to||grupo frontera,un x100to,Grupo Frontera & Bad Bunny,single,False,194563.0,1
+una bachata||lola indigo,UNA BACHATA,Lola Indigo,album,False,157846.0,7
+una foto remix (feat. emilia)||mesita,Una Foto Remix (feat. Emilia),Mesita & Nicki Nicole & Tiago PZK,single,False,243898.0,1
+una velita||bad bunny,Una Velita,Bad Bunny,single,True,239986.0,1
+underneath the tree||kelly clarkson,Underneath the Tree,Kelly Clarkson,album,False,229640.0,14
+uwaie||kapo,UWAIE,Kapo,single,False,172427.0,1
+vacile||yan block,Vacile,Yan Block,single,True,140239.0,1
+vagabundo||sebastian yatra,VAGABUNDO,Sebastian Yatra & Manuel Turizo & Beéle,single,False,215600.0,1
+vampire||olivia rodrigo,vampire,Olivia Rodrigo,single,True,219724.0,1
+vente conmigo||feid,VENTE CONMIGO,Feid,single,False,186000.0,1
+vida de rock||duki,Vida De Rock,Duki,album,True,181503.0,15
+vista al mar||quevedo,VISTA AL MAR,Quevedo,album,False,180672.0,16
+volver||tainy,VOLVER,Tainy,album,True,185806.0,19
+vou 787||bad bunny,VOU 787,Bad Bunny,album,True,123643.0,22
+vuelve candy b||bad bunny,VUELVE CANDY B,Bad Bunny,album,True,266171.0,22
+"vvs switch (feat. hades66, luar la l & cdobleta) - remix||pressure 9x19","VVS Switch (feat. Hades66, Luar La L & CDobleta) - Remix",Pressure 9X19 & Anuel AA & YOVNGCHIMI,single,True,555071.0,1
+wanda||quevedo,WANDA,Quevedo,album,False,160909.0,16
+we can't be friends (wait for your love)||ariana grande,we can't be friends (wait for your love),Ariana Grande,album,False,228639.0,13
+where she goes||bad bunny,WHERE SHE GOES,Bad Bunny,single,True,231704.0,1
+whisky||samuel g,Whisky,Samuel G & Oscar el Ruso & Aissa,single,False,305265.0,1
+wya remix red||j abdiel,WYA REMIX RED,J Abdiel & De La Rose & Yan Block,single,True,321741.0,1
+x'clusivo - remix||gonzy,X'CLUSIVO - REMIX,Gonzy & SAIKO & Arcángel,single,True,208133.0,1
+x'clusivo||gonzy,X'CLUSIVO,Gonzy,single,True,175586.0,1
+xxx_rosario_xxx||saiko,Xxx_Rosario_xxX,Saiko,album,True,188936.0,7
+ya es navidad popurrí: ya es navidad- zúmbale a la pandereta - ya vienen los reyes magos - arre borriquito - ya es navidad||raya real,Ya es Navidad Popurrí: Ya es Navidad- Zúmbale a la pandereta - Ya vienen los Reyes Magos - Arre Borriquito - Ya es Navidad,Raya Real,album,False,262144.0,9
+yandel 150||yandel,Yandel 150,Yandel,album,True,216148.0,17
+yankee 150||yandel,Yankee 150,Yandel & Feid & Daddy Yankee,single,True,242667.0,1
+"yes, and?||ariana grande","yes, and?",Ariana Grande,single,True,214994.0,1
+yo lo soñé||saiko,YO LO SOÑÉ,SAIKO,album,False,175456.0,16
+yo sé||yan block,Yo sé,Yan Block & TORRRES,single,True,129705.0,1
+yo tengo un novio||lola indigo,YO TENGO UN NOVIO,Lola Indigo,album,False,144424.0,7
+yotuloko||omar montes,YOTULOKO,Omar Montes & Rels B,single,False,213699.0,1
+"young miko: bzrp music sessions, vol. 58||bizarrap","Young Miko: Bzrp Music Sessions, Vol. 58",Bizarrap & Young Miko,single,False,187172.0,1
+zorra||nebulossa,ZORRA,Nebulossa,single,True,183577.0,1

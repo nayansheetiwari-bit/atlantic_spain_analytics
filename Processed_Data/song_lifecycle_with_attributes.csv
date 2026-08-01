@@ -1,0 +1,546 @@
+song_id,song,artist,entry_date,exit_date,total_days,peak_position,peak_date,time_to_peak_days,n_runs,is_currently_active,first_position,last_position,lifecycle_stage,first_avg_position,last_avg_position,album_type,is_explicit,duration_ms,total_tracks
+la bachata||manuel turizo,La Bachata,Manuel Turizo,2024-05-18,2025-11-19,538,11,2025-01-01,228,2,False,24,46,Decline,22.4,45.4,album,False,162637.0,15
+el merengue||marshmello,El Merengue,Marshmello,2024-05-18,2025-11-18,487,5,2024-05-18,0,8,False,5,46,Decline,5.0,47.2,album,False,189668.0,11
+columbia||quevedo,Columbia,Quevedo,2024-07-08,2025-11-02,463,1,2024-07-09,1,2,False,39,46,Decline,8.6,46.8,single,False,186000.0,1
+vagabundo||sebastian yatra,VAGABUNDO,Sebastian Yatra & Manuel Turizo & Beéle,2024-05-18,2025-10-16,388,3,2024-06-04,17,13,False,39,47,Decline,24.0,46.4,single,False,215600.0,1
+la falda||myke towers,LA FALDA,Myke Towers,2024-11-25,2025-11-23,359,1,2025-02-18,85,1,False,3,44,Decline,9.8,44.2,album,True,174229.0,23
+luna||feid,LUNA,Feid,2024-12-02,2025-11-27,357,2,2025-01-11,40,1,True,28,50,Peak,30.0,42.8,album,False,196800.0,10
+qlona||karol g,QLONA,KAROL G,2024-08-19,2025-10-19,342,8,2024-09-14,26,5,False,37,50,Decline,27.6,47.8,album,True,172797.0,9
+manos rotas||dellafuente,Manos Rotas,DELLAFUENTE & Morad,2024-11-18,2025-11-23,329,1,2024-11-29,11,7,False,13,42,Decline,13.2,39.6,single,False,168594.0,1
+polaris - remix||saiko,POLARIS - Remix,Saiko & Feid & Quevedo,2024-06-11,2025-05-09,324,1,2024-06-11,0,2,False,1,50,Decline,1.0,46.8,single,True,288000.0,1
+lala||myke towers,LALA,Myke Towers,2024-06-29,2025-09-24,310,1,2024-07-05,6,2,False,42,49,Decline,20.4,49.2,album,True,197920.0,23
+baby hello||rauw alejandro,BABY HELLO,Rauw Alejandro,2024-06-25,2025-04-19,296,2,2024-06-28,3,1,False,4,50,Decline,3.2,47.8,album,True,222461.0,14
+modelito||mora,MODELITO,Mora,2024-09-09,2025-06-17,279,4,2024-11-12,64,1,False,50,42,Decline,45.0,43.8,album,True,190496.0,14
+el cielo||sky rompiendo,El Cielo,Sky Rompiendo & Feid & Myke Towers,2024-06-04,2025-03-09,271,2,2024-06-10,6,4,False,10,50,Decline,11.8,48.4,single,True,191320.0,1
+x'clusivo - remix||gonzy,X'CLUSIVO - REMIX,Gonzy & SAIKO & Arcángel,2025-03-03,2025-11-23,262,1,2025-03-03,0,1,False,1,40,Decline,1.8,42.0,single,True,208133.0,1
+los del espacio||lit killah,Los del Espacio,LIT killah,2024-06-04,2025-02-16,257,2,2024-06-09,5,1,False,16,50,Decline,13.2,48.6,single,False,338000.0,1
+a 300||jc reyes,A 300,JC Reyes & Pedro Calderon,2024-08-06,2025-04-24,255,11,2025-01-14,161,2,False,50,32,Decline,46.4,27.6,single,False,169208.0,1
+lo que tiene||morad,Lo Que Tiene,Morad & Beny Jr & Rvfv,2025-03-10,2025-11-23,254,5,2025-03-13,3,1,False,12,41,Decline,8.8,39.0,single,False,259200.0,1
+cosas que no te dije||saiko,COSAS QUE NO TE DIJE,Saiko,2024-08-16,2025-04-27,253,7,2024-12-12,118,1,False,42,44,Decline,35.8,42.6,single,False,224725.0,1
+1000cosas||lola indigo,1000COSAS,Lola Indigo & Manuel Turizo,2025-03-10,2025-11-13,245,3,2025-03-10,0,1,False,3,44,Decline,3.4,42.0,single,False,239482.0,1
+arena y sal||omar montes,Arena y Sal,Omar Montes & Saiko & Tunvao,2024-05-21,2025-01-20,242,3,2024-08-06,77,2,False,18,39,Decline,20.4,38.2,single,False,174415.0,1
+la capi||myke towers,LA CAPI,Myke Towers,2024-12-14,2025-09-25,233,13,2025-01-22,39,4,False,41,49,Decline,35.6,41.0,album,True,202360.0,23
+reina||mora,REINA,Mora,2024-08-30,2025-04-17,229,1,2024-08-30,0,1,False,1,45,Decline,1.0,40.6,album,True,211879.0,15
+santa||rvssian,Santa,Rvssian,2025-04-16,2025-11-27,224,1,2025-04-21,5,1,True,34,43,Peak,13.4,36.2,single,False,193038.0,2
+holanda||jhayco,Holanda,Jhayco,2024-08-04,2025-03-12,219,3,2024-08-16,12,1,False,47,45,Decline,33.0,47.6,single,True,231693.0,1
+gata only||floyymenor,Gata Only,FloyyMenor & Cris Mj,2025-02-24,2025-10-14,217,2,2025-04-06,41,4,False,41,50,Decline,28.4,48.2,single,True,222000.0,1
+classy 101||feid,Classy 101,Feid & Young Miko,2024-05-18,2025-01-17,211,7,2024-05-18,0,3,False,7,48,Decline,7.4,48.0,single,True,195986.0,1
+no_se_ve.mp3||emilia,No_se_ve.mp3,Emilia & LUDMILLA & ZECCA,2024-06-08,2025-02-09,209,13,2024-08-25,78,4,False,47,48,Decline,39.4,47.6,single,True,203636.0,1
+badgyal||saiko,BADGYAL,SAIKO,2025-04-28,2025-11-23,208,1,2025-05-01,3,1,False,4,36,Decline,2.4,35.0,album,True,253962.0,16
+supernova||saiko,Supernova,Saiko,2024-05-18,2025-05-03,207,1,2024-05-18,0,5,False,1,45,Decline,2.2,42.4,single,False,190909.0,1
+el tonto||lola indigo,EL TONTO,Lola Indigo,2024-05-18,2025-01-10,205,2,2024-05-18,0,4,False,2,50,Decline,3.2,48.8,album,False,187986.0,11
+la_original.mp3||emilia,La_Original.mp3,Emilia,2024-11-04,2025-06-03,202,10,2025-03-08,124,3,False,24,50,Decline,30.4,47.4,album,False,140625.0,13
+adivino||myke towers,ADIVINO,Myke Towers & Bad Bunny,2025-04-28,2025-11-16,201,1,2025-04-28,0,1,False,1,49,Decline,3.0,47.4,single,True,278644.0,1
+friki||gonzy,FRIKI,Gonzy,2025-05-10,2025-11-26,198,8,2025-06-26,47,1,False,49,49,Decline,44.2,37.2,single,True,189066.0,1
+quien es dei v?||dei v,Quien Es Dei V?,Dei V,2024-09-24,2025-04-09,196,10,2024-10-04,10,1,False,37,50,Decline,27.0,46.0,single,True,162244.0,1
+perro negro||bad bunny,PERRO NEGRO,Bad Bunny,2024-10-14,2025-05-31,195,2,2024-10-17,3,2,False,5,40,Decline,3.4,31.2,album,True,162767.0,22
+oa||anuel aa,OA,Anuel AA & Quevedo & Maluma,2024-10-16,2025-04-27,192,3,2024-11-11,26,1,False,8,45,Decline,7.0,44.8,single,True,235200.0,1
+narcotics (with bryant myers)||dei v,Narcotics (with Bryant Myers),Dei V & Bryant Myers,2024-10-04,2025-06-11,188,15,2024-12-28,85,3,False,35,50,Decline,31.4,49.8,single,True,173991.0,1
+diluvio||rauw alejandro,DILUVIO,Rauw Alejandro,2024-10-21,2025-10-14,188,3,2024-11-16,26,2,False,29,49,Decline,24.6,43.2,album,True,197052.0,14
+si no estás||iñigo quintero,Si No Estás,iñigo quintero,2024-09-20,2025-04-03,187,1,2024-09-29,9,4,False,48,50,Decline,30.0,44.4,single,False,184061.0,1
+madrid city||ana mena,Madrid City,Ana Mena,2024-09-30,2025-04-15,181,13,2025-01-03,95,2,False,16,49,Decline,23.6,46.4,single,False,172727.0,1
+el conjuntito||el bobe,El Conjuntito,El Bobe & Omar Montes,2025-03-24,2025-09-23,180,1,2025-04-09,16,1,False,32,50,Decline,14.4,48.6,single,False,158711.0,1
+mi luz (ft. rels b)||rvfv,Mi Luz (ft. Rels B),Rvfv,2024-10-23,2025-10-18,172,32,2025-10-11,353,11,False,50,50,Decline,48.2,43.4,album,False,168000.0,15
+buenas||quevedo,Buenas,Quevedo & Saiko,2024-09-24,2025-03-12,170,1,2024-09-24,0,1,False,1,48,Decline,1.2,47.0,single,False,192954.0,1
+casanova||soolking,Casanova,Soolking & Lola Indigo & Rvfv,2024-12-10,2025-05-29,168,1,2025-01-01,22,1,False,12,50,Decline,7.6,47.8,single,False,243806.0,1
+la reina||lola indigo,LA REINA,Lola Indigo,2025-06-16,2025-11-26,162,4,2025-06-20,4,1,False,17,48,Decline,11.4,37.4,single,False,150000.0,1
+rapido (with cris mj)||dei v,Rapido (with Cris Mj),Dei V,2025-06-16,2025-11-27,162,5,2025-08-22,67,1,True,33,48,Decline,23.6,42.0,album,True,146000.0,16
+punto g||quevedo,PUNTO G,Quevedo,2024-05-18,2025-01-13,162,23,2024-05-30,12,5,False,27,50,Decline,26.8,46.4,album,False,151324.0,16
+tu$$i (with dei v)||yovngchimi,TU$$I (with Dei V),YOVNGCHIMI,2025-03-01,2025-08-16,160,11,2025-03-19,18,2,False,50,50,Decline,49.2,49.2,album,True,163200.0,16
+fardos||jc reyes,FARDOS,JC Reyes & De La Ghetto,2025-02-18,2025-07-30,160,1,2025-02-22,4,1,False,14,50,Decline,10.2,44.8,single,False,183335.0,1
+playa del inglés||quevedo,PLAYA DEL INGLÉS,Quevedo,2024-05-18,2024-12-12,159,15,2024-05-18,0,2,False,15,50,Decline,16.2,49.2,album,False,237525.0,16
+si antes te hubiera conocido||karol g,Si Antes Te Hubiera Conocido,KAROL G,2025-06-22,2025-11-27,157,1,2025-07-02,10,1,True,6,15,Peak,5.0,12.8,single,False,195824.0,1
+nochentera||vicco,Nochentera,Vicco,2024-05-18,2025-01-09,156,9,2024-05-27,9,4,False,11,49,Decline,10.8,47.2,single,False,202184.0,1
+diabólica||cris mj,Diabólica,Cris Mj,2025-03-13,2025-08-19,156,14,2025-03-23,10,1,False,50,48,Decline,35.0,47.8,album,True,192000.0,17
+real gangsta love||trueno,REAL GANGSTA LOVE,Trueno,2025-06-06,2025-11-16,154,1,2025-06-12,6,2,False,49,48,Decline,23.0,46.8,album,True,145342.0,13
+una foto remix (feat. emilia)||mesita,Una Foto Remix (feat. Emilia),Mesita & Nicki Nicole & Tiago PZK,2025-01-11,2025-06-15,154,6,2025-02-01,21,1,False,36,49,Decline,30.0,49.2,single,False,243898.0,1
+where she goes||bad bunny,WHERE SHE GOES,Bad Bunny,2024-05-21,2024-10-28,154,1,2024-05-21,0,2,False,1,49,Decline,1.0,47.4,single,True,231704.0,1
+amargura||karol g,AMARGURA,KAROL G,2024-05-26,2025-10-31,153,16,2025-07-26,426,2,False,50,49,Decline,47.4,41.0,album,True,170480.0,17
+clavaito||chanel,Clavaito,Chanel & Abraham Mateo,2024-05-18,2025-01-04,153,6,2024-06-02,15,2,False,8,50,Decline,8.4,44.8,single,False,162740.0,1
+el patio||pepe y vizio,El Patio,Pepe y Vizio & Delaossa & KIDDO,2025-02-22,2025-08-27,152,8,2025-03-07,13,4,False,47,49,Decline,41.4,49.4,single,False,232645.0,1
+donde se aprende a querer?||mora,DONDE SE APRENDE A QUERER?,Mora,2024-08-30,2025-02-17,152,3,2024-08-30,0,6,False,3,50,Decline,4.8,49.2,album,False,144427.0,15
+martini||dei v,Martini,Dei V,2025-05-02,2025-11-23,150,7,2025-06-17,46,6,False,40,50,Decline,39.2,45.6,album,True,164365.0,16
+rara vez||taiu,Rara Vez,Taiu & Milo j,2024-05-18,2024-12-13,147,15,2024-05-20,2,5,False,16,49,Decline,16.0,48.4,single,False,128677.0,1
+no pienso llamar||soge culebra,NO PIENSO LLAMAR,Soge Culebra,2024-10-07,2025-03-02,147,7,2024-12-23,77,1,False,16,50,Decline,19.2,48.2,album,False,198352.0,13
+el mambo||kiko rivera,El Mambo,Kiko Rivera,2024-10-04,2025-03-01,145,2,2024-10-13,9,2,False,39,48,Decline,23.8,46.8,single,False,129845.0,1
+wanda||quevedo,WANDA,Quevedo,2024-05-18,2024-12-07,145,18,2024-05-18,0,2,False,18,49,Decline,19.4,49.0,album,False,160909.0,16
+ohnana||kapo,Ohnana,Kapo,2025-07-04,2025-11-27,145,2,2025-08-01,28,1,True,40,34,Peak,27.6,30.6,single,False,156577.0,1
+goteras||omar montes,Goteras,Omar Montes & JC Reyes,2025-06-30,2025-11-23,145,1,2025-07-08,8,1,False,7,46,Decline,5.6,42.6,single,False,216450.0,1
+beso||rosalía,BESO,ROSALÍA & Rauw Alejandro,2024-05-18,2024-10-06,142,4,2024-05-18,0,1,False,4,47,Decline,4.8,45.8,single,False,194543.0,3
+wya remix red||j abdiel,WYA REMIX RED,J Abdiel & De La Rose & Yan Block,2025-06-19,2025-11-16,140,22,2025-07-12,23,2,False,43,46,Decline,40.0,44.4,single,True,321741.0,1
+crush||sky rompiendo,CRUSH,Sky Rompiendo & Dei V,2025-04-07,2025-08-23,137,15,2025-04-27,20,1,False,47,45,Decline,30.8,43.4,single,False,233333.0,1
+trending remix (with myke towers)||dei v,Trending Remix (with Myke Towers),Dei V,2025-03-03,2025-07-20,137,10,2025-03-10,7,1,False,45,49,Decline,41.0,47.4,single,True,225154.0,1
+antidepresivos||saiko,Antidepresivos,Saiko,2024-08-06,2024-12-19,136,13,2024-08-06,0,1,False,13,41,Decline,17.0,40.8,single,False,145384.0,1
+"quevedo: bzrp music sessions, vol. 52||bizarrap","Quevedo: Bzrp Music Sessions, Vol. 52",Bizarrap & Quevedo,2024-05-18,2025-01-03,133,27,2024-05-29,11,4,False,31,43,Decline,31.4,46.2,single,False,198937.0,1
+todo contigo||álvaro de luna,Todo Contigo,Álvaro De Luna,2024-05-18,2024-09-23,129,12,2024-05-18,0,1,False,12,33,Decline,13.0,28.4,single,False,165527.0,1
+coco chanel||eladio carrion,Coco Chanel,Eladio Carrion,2024-05-18,2024-09-29,127,16,2024-05-24,6,3,False,17,49,Decline,17.6,48.2,album,True,208125.0,18
+yandel 150||yandel,Yandel 150,Yandel,2024-05-18,2024-09-23,125,10,2024-05-18,0,2,False,10,40,Decline,10.2,40.4,album,True,216148.0,17
+luces de tecno||feid,LUCES DE TECNO,Feid,2024-09-30,2025-02-03,124,7,2024-09-30,0,2,False,7,46,Decline,8.6,46.2,album,False,164293.0,16
+comuna 3||jc reyes,COMUNA 3,JC Reyes & The Rudeboyz,2025-05-16,2025-09-17,122,12,2025-06-05,20,1,False,47,49,Decline,39.8,47.0,single,False,154128.0,1
+tqg||karol g,TQG,KAROL G,2024-05-18,2025-08-08,120,9,2024-05-18,0,2,False,9,48,Decline,10.2,48.2,album,True,197933.0,17
+luna llena||beny jr,Luna llena,Beny Jr,2025-07-31,2025-11-27,119,4,2025-10-14,75,1,True,40,26,Growth,38.4,22.8,album,False,169846.0,13
+seda||bad bunny,SEDA,Bad Bunny,2024-10-14,2025-02-13,119,6,2024-10-14,0,2,False,6,50,Decline,7.8,46.8,album,True,190476.0,22
+peligrosa||floyymenor,PELIGROSA,FloyyMenor,2025-07-31,2025-11-27,119,3,2025-09-08,39,1,True,49,49,Peak,46.4,38.4,album,True,134930.0,7
+yo lo soñé||saiko,YO LO SOÑÉ,SAIKO,2025-04-19,2025-08-16,118,1,2025-04-30,11,1,False,8,46,Decline,7.0,44.2,album,False,175456.0,16
+mami chula||jhayco,Mami Chula,Jhayco & Quevedo,2024-05-18,2024-09-18,118,6,2024-05-18,0,2,False,6,48,Decline,6.4,45.4,single,False,220600.0,1
+lady madrizzz||céro,lady madrizZz,céro,2024-11-03,2025-03-02,118,8,2024-11-16,13,2,False,47,49,Decline,36.2,45.2,single,False,131020.0,1
+bby boo - remix||izaak,BBY BOO - REMIX,iZaak & Jhayco & Anuel AA,2025-03-30,2025-07-23,115,5,2025-04-18,19,1,False,32,39,Decline,32.0,36.6,single,True,275862.0,3
+yotuloko||omar montes,YOTULOKO,Omar Montes & Rels B,2025-07-14,2025-11-05,114,22,2025-07-27,13,1,False,36,46,Decline,33.4,43.0,single,False,213699.0,1
+cuando te vi | crossover #5||big one,Cuando Te Vi | CROSSOVER #5,Big One & Maria Becerra & Trueno,2025-07-05,2025-10-28,114,11,2025-08-14,40,1,False,43,49,Decline,42.0,45.8,single,True,218400.0,1
+potra salvaje - hard remix||isabel aaiún,Potra Salvaje - Hard Remix,Isabel Aaiún & Fernando Moreno,2025-05-29,2025-09-24,114,3,2025-06-18,20,2,False,47,48,Decline,30.0,40.0,single,False,342000.0,1
+eskeleto||saiko,ESKELETO,SAIKO,2025-04-28,2025-10-23,113,11,2025-05-02,4,2,False,12,50,Decline,13.6,45.8,album,True,279893.0,16
+desataaa||ovy on the drums,DESATAAA,Ovy On The Drums & Myke Towers & SAIKO,2025-03-17,2025-07-09,113,6,2025-03-21,4,1,False,9,50,Decline,10.8,48.6,single,True,197383.0,1
+coco loco||maluma,COCO LOCO,Maluma,2024-07-01,2024-11-26,113,9,2024-08-06,36,2,False,50,49,Decline,33.0,48.4,album,False,166734.0,25
+no estuviste en lo malo - remix||morad,No Estuviste En Lo Malo - REMIX,Morad & Beny Jr & DELLAFUENTE,2024-10-07,2025-01-31,112,12,2024-10-07,0,2,False,12,50,Decline,16.4,47.6,single,False,268320.0,1
+"rauw alejandro: bzrp music sessions, vol. 56||bizarrap","Rauw Alejandro: Bzrp Music Sessions, Vol. 56",Bizarrap & Rauw Alejandro,2024-06-24,2024-10-13,111,1,2024-06-24,0,1,False,1,48,Decline,1.0,49.2,single,True,191254.0,1
+no te quieren conmigo||gaby music,No Te Quieren Conmigo,Gaby Music & Lunay & Luar La L,2024-12-20,2025-04-10,110,4,2025-01-10,21,1,False,50,43,Decline,29.4,31.2,single,False,252040.0,1
+seya||gims,SEYA,GIMS,2024-10-21,2025-02-27,109,21,2024-12-20,60,3,False,50,50,Decline,43.2,48.8,album,False,188484.0,21
+la ranger (feat. myke towers)||the academy: segunda misión,LA RANGER (feat. Myke Towers),The Academy: Segunda Misión & Justin Quiles & Lenny Tavárez,2025-03-31,2025-07-16,107,3,2025-04-11,11,1,False,7,45,Decline,9.4,43.4,album,True,229738.0,9
+tu silueta||diegote,Tu Silueta,Diegote,2025-07-14,2025-10-28,106,5,2025-07-31,17,1,False,15,50,Decline,15.4,48.4,single,False,170480.0,1
+cupido||tini,Cupido,TINI,2024-05-18,2024-09-12,105,17,2024-05-19,1,2,False,19,49,Decline,18.8,48.4,album,False,174369.0,14
+lollipop||darell,Lollipop,Darell,2024-10-02,2025-01-17,105,1,2024-10-21,19,2,False,43,50,Decline,24.8,48.8,album,True,199946.0,18
+vacile||yan block,Vacile,Yan Block,2025-08-15,2025-11-27,105,16,2025-10-17,63,1,True,36,47,Decline,35.8,40.2,single,True,140239.0,1
+la bebe - remix||yng lvcas,La Bebe - Remix,Yng Lvcas & Peso Pluma,2024-05-18,2024-08-29,104,10,2024-06-01,14,1,False,13,49,Decline,13.6,47.0,single,True,234352.0,2
+si la calle llama - remix||eladio carrion,Si La Calle Llama - Remix,Eladio Carrion,2024-05-18,2024-08-29,104,20,2024-05-19,1,1,False,22,46,Decline,21.8,47.8,album,True,240000.0,18
+corazón roto pt. 3||brray,Corazón Roto pt. 3,Brray & Anuel AA & Chencho Corleone,2024-09-13,2025-02-04,104,21,2024-09-27,14,4,False,35,50,Decline,32.2,48.2,single,True,348400.0,1
+mercho||lil cake,MERCHO,LiL CaKe & Migrantes,2024-05-18,2024-08-29,104,21,2024-05-29,11,1,False,25,47,Decline,24.8,43.8,single,False,161451.0,1
+hay lupita||lomiiel,HAY LUPITA,Lomiiel,2025-07-12,2025-10-29,103,2,2025-08-04,23,2,False,32,47,Decline,29.6,44.0,single,False,105836.0,1
+"young miko: bzrp music sessions, vol. 58||bizarrap","Young Miko: Bzrp Music Sessions, Vol. 58",Bizarrap & Young Miko,2025-01-13,2025-04-26,101,1,2025-01-13,0,1,False,1,50,Decline,1.0,49.0,single,False,187172.0,1
+corazón vacío||maria becerra,CORAZÓN VACÍO,Maria Becerra,2024-07-05,2024-10-13,101,19,2024-07-19,14,1,False,40,44,Decline,40.0,47.0,single,False,160535.0,1
+el pantalon - rumbas||omar montes,EL PANTALON - RUMBAS,Omar Montes,2025-06-02,2025-09-12,101,2,2025-06-16,14,1,False,8,50,Decline,8.0,45.6,album,False,193066.0,11
+uwaie||kapo,UWAIE,Kapo,2025-08-20,2025-11-27,100,2,2025-08-29,9,1,True,27,42,Peak,16.6,37.6,single,False,172427.0,1
+m.a.i||milo j,M.A.I,Milo j,2025-01-17,2025-04-30,100,4,2025-01-31,14,2,False,40,50,Decline,28.8,41.0,album,False,184027.0,10
+el fin del mundo||la la love you,El Fin del Mundo,La La Love You,2025-06-03,2025-11-23,98,37,2025-08-25,83,9,False,48,48,Mature,43.4,46.4,album,False,188093.0,18
+hey mor||ozuna,Hey Mor,Ozuna,2024-05-18,2024-09-12,97,30,2024-05-18,0,3,False,30,50,Decline,30.6,49.6,album,False,196600.0,18
+si no es contigo||cris mj,SI NO ES CONTIGO,Cris Mj,2025-06-18,2025-09-20,92,31,2025-08-09,52,1,False,44,47,Decline,38.2,46.0,single,True,156000.0,1
+beautiful things||benson boone,Beautiful Things,Benson Boone,2025-03-13,2025-06-23,91,17,2025-04-04,22,2,False,47,47,Decline,44.2,47.2,album,False,180304.0,15
+guay||ozuna,Guay,Ozuna & Bad Gyal,2025-04-21,2025-07-20,90,7,2025-04-27,6,1,False,22,47,Decline,19.6,43.6,single,False,210788.0,1
+eva longoria||ozuna,Eva Longoria,Ozuna,2024-08-12,2024-11-24,90,8,2024-08-29,17,3,False,49,50,Decline,25.6,49.6,album,False,199850.0,7
+apaga el cel||floyymenor,APAGA EL CEL,FloyyMenor & Lewis Somes,2025-05-26,2025-09-04,89,7,2025-06-12,17,2,False,48,50,Decline,39.8,49.2,single,True,184806.0,1
+también||myke towers,TAMBIÉN,Myke Towers,2025-08-24,2025-11-27,88,5,2025-10-06,43,2,True,41,45,Decline,35.0,34.0,album,True,139546.0,20
+chulo pt.2||bad gyal,Chulo pt.2,Bad Gyal & Tokischa & Young Miko,2024-06-24,2024-10-13,87,22,2024-06-28,4,2,False,25,47,Decline,24.6,47.8,single,True,219333.0,1
+otra noche (feat. darell)||myke towers,OTRA NOCHE (feat. Darell),Myke Towers,2025-08-24,2025-11-16,85,11,2025-09-07,14,1,False,12,41,Decline,17.0,36.6,album,True,224120.0,20
+me has invitado a bailar||dani fernández,Me has invitado a bailar,Dani Fernández,2025-09-04,2025-11-27,85,15,2025-10-31,57,1,True,47,36,Growth,38.2,33.8,single,False,192906.0,1
+carita triste||ana mena,CARITA TRISTE,Ana Mena & Emilia,2025-09-01,2025-11-23,84,9,2025-09-07,6,1,False,14,38,Decline,15.6,39.4,single,False,175296.0,1
+ella baila sola||eslabon armado,Ella Baila Sola,Eslabon Armado,2024-05-18,2024-08-09,84,9,2024-06-03,16,1,False,23,48,Decline,23.0,44.8,album,False,165671.0,16
+niña bonita||feid,Niña Bonita,Feid & Sean Paul,2024-05-18,2024-08-08,83,13,2024-05-19,1,1,False,14,49,Decline,19.0,47.4,single,False,187653.0,1
+las babys||aitana,LAS BABYS,Aitana,2024-06-09,2024-08-29,82,4,2024-06-11,2,1,False,5,40,Decline,6.2,34.6,single,True,153827.0,1
+thalía||cyril kamer,Thalía,Cyril Kamer,2025-03-15,2025-06-04,81,9,2025-04-09,25,1,False,45,44,Decline,41.0,39.4,single,False,183428.0,1
+los ángeles||aitana,Los Ángeles,Aitana,2024-05-18,2024-08-05,80,20,2024-05-18,0,1,False,20,44,Decline,23.0,43.8,single,False,158483.0,1
+suano||ntg,Suano,NTG & Amenazzy,2025-05-16,2025-08-09,80,6,2025-06-02,17,2,False,34,50,Decline,24.0,46.4,single,True,137264.0,1
+se me olvida||maisak,SE ME OLVIDA,Maisak & Feid,2025-08-24,2025-11-16,79,11,2025-09-01,8,2,False,48,42,Decline,42.2,43.6,single,True,225373.0,1
+monaco||bad bunny,MONACO,Bad Bunny,2024-10-14,2025-01-12,78,1,2024-10-14,0,3,False,1,50,Decline,1.0,49.4,album,True,267194.0,22
+hey lil mama||eladio carrion,Hey Lil Mama,Eladio Carrion,2025-01-21,2025-04-13,78,8,2025-01-25,4,2,False,9,48,Decline,14.8,48.0,album,False,216338.0,17
+una bachata||lola indigo,UNA BACHATA,Lola Indigo,2025-02-04,2025-04-27,77,8,2025-02-04,0,2,False,8,46,Decline,11.2,46.2,album,False,157846.0,7
+buscando money||twenty six,Buscando Money,TWENTY SIX & Tayson Kryss,2025-02-02,2025-04-17,73,4,2025-02-15,13,1,False,40,48,Decline,18.2,47.2,single,False,150000.0,2
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso","Japoni (feat. Camin, Moncho Chavea, Jthyago & Samueliyo Baby)",Oscar el Ruso & Samuel G & Omar Montes,2025-01-18,2025-06-17,72,26,2025-02-25,38,6,False,49,49,Decline,46.0,47.8,single,False,248004.0,1
+rueda||rvfv,RUEDA,Rvfv,2025-06-02,2025-08-14,70,21,2025-06-19,17,2,False,47,48,Decline,46.0,45.2,album,False,213120.0,20
+tengo un plan||key-key,Tengo Un Plan,Key-Key,2025-04-04,2025-06-11,69,11,2025-04-14,10,1,False,39,47,Decline,33.2,47.2,single,False,189282.0,1
+duro de verdad pt.2||los sufridos,Duro De Verdad pt.2,Los Sufridos & Bad Gyal,2025-09-20,2025-11-27,69,1,2025-09-27,7,1,True,39,27,Peak,13.4,23.0,single,False,204303.0,1
+offline||young miko,offline,Young Miko,2025-04-07,2025-06-15,69,16,2025-04-09,2,1,False,26,48,Decline,21.8,46.8,album,True,201935.0,16
+arranca (feat. omega)||becky g,Arranca (feat. Omega),Becky G & Omega,2024-05-18,2024-07-25,69,38,2024-05-18,0,1,False,38,50,Mature,39.0,47.6,single,False,166529.0,1
+la marina sta morena||figa flawas,LA MARINA STA MORENA,Figa Flawas,2025-08-07,2025-10-15,69,19,2025-09-04,28,1,False,49,42,Decline,42.4,44.0,single,False,131332.0,1
+la rizos [dime si le comento a la pura]||las 2k,La Rizos [Dime Si Le Comento a la Pura],Las 2K & Chardo Chardemio & Melody Records International,2025-08-25,2025-11-06,69,22,2025-09-15,21,2,False,41,48,Decline,38.2,42.0,single,False,218119.0,1
+asi es la vida||enrique iglesias,ASI ES LA VIDA,Enrique Iglesias & Maria Becerra,2024-11-22,2025-03-23,67,38,2025-01-31,70,3,False,50,48,Decline,48.0,48.8,single,False,172095.0,1
+pacto (feat. bryant myers & dei v) - remix||jay wheeler,Pacto (feat. Bryant Myers & Dei V) - Remix,Jay Wheeler & Anuel AA & Hades66,2024-07-29,2024-10-06,66,20,2024-08-19,21,3,False,36,45,Decline,45.8,46.6,single,True,346000.0,1
+la vida sin ti||rels b,La Vida Sin Ti,Rels B,2025-04-25,2025-06-29,66,8,2025-05-02,7,1,False,15,47,Decline,15.8,48.2,album,False,164470.0,13
+maquillaje||renn,Maquillaje,Renn & Yexel,2025-03-21,2025-06-02,65,18,2025-04-08,18,3,False,50,38,Decline,45.2,36.0,single,True,211969.0,1
+q u e v a s h a c e r h o y ?||omar courtz,Q U E V A S H A C E R H O Y ?,Omar Courtz,2025-09-25,2025-11-27,64,1,2025-10-02,7,1,True,39,14,Peak,16.8,14.4,album,True,224022.0,17
+después de la 1||cris mj,Después De La 1,Cris Mj & FloyyMenor,2025-09-19,2025-11-23,63,11,2025-09-27,8,1,False,41,43,Decline,24.2,45.4,single,True,177600.0,2
+gatita gangster||karol g,GATITA GANGSTER,KAROL G,2024-09-13,2024-11-24,63,30,2024-10-12,29,2,False,49,43,Decline,43.6,44.8,album,True,170920.0,9
+"shakira: bzrp music sessions, vol. 53||bizarrap","Shakira: Bzrp Music Sessions, Vol. 53",Bizarrap & Shakira,2024-05-18,2024-07-18,61,30,2024-05-23,5,1,False,33,50,Decline,33.0,49.8,single,False,214945.0,1
+soltera||shakira,Soltera,Shakira,2025-09-28,2025-11-27,61,5,2025-10-14,16,1,True,38,33,Peak,27.0,30.6,single,False,214642.0,1
+la sevillana - sevillanas||omar montes,LA SEVILLANA - SEVILLANAS,Omar Montes,2025-05-05,2025-07-03,60,8,2025-05-05,0,1,False,8,47,Decline,9.2,46.6,album,False,220360.0,11
+"si si si si (feat. eladio carrion, bryant myers, dei v)||the academy: segunda misión","SI SI SI SI (feat. Eladio Carrion, Bryant Myers, Dei V)",The Academy: Segunda Misión & Justin Quiles & Lenny Tavárez,2025-03-31,2025-06-08,59,16,2025-03-31,0,3,False,16,50,Decline,24.8,49.0,album,True,241958.0,9
+"milo j: bzrp music sessions, vol. 57||bizarrap","Milo J: Bzrp Music Sessions, Vol. 57",Bizarrap & Milo j,2024-10-07,2025-02-10,59,1,2024-10-07,0,2,False,1,50,Decline,1.8,45.6,single,False,189901.0,1
+cafe malibú||sech,Cafe Malibú,Sech & Mora & Saiko,2024-07-23,2024-09-19,59,9,2024-07-25,2,1,False,10,47,Decline,11.4,38.6,single,True,260307.0,1
+antes||rvfv,Antes,Rvfv & Edu García,2024-05-18,2024-07-22,58,29,2024-05-18,0,3,False,29,45,Decline,32.4,46.6,single,False,153684.0,1
+un rodeoooo||rels b,Un Rodeoooo,Rels B,2024-07-23,2024-09-23,57,36,2024-08-10,18,2,False,48,46,Decline,47.6,47.4,album,False,136082.0,9
+celine (with kidd keo)||ghost killer track,Celine (with Kidd Keo),Ghost Killer Track & Kidd Keo,2025-10-03,2025-11-27,55,9,2025-10-18,15,1,True,50,46,Peak,34.2,40.6,single,False,176017.0,1
+ferxxo 151||feid,FERXXO 151,Feid & ICON,2024-08-26,2024-11-06,55,9,2024-08-26,0,2,False,9,50,Decline,19.2,48.6,single,False,195653.0,1
+qué pecao||manuel turizo,Qué Pecao,Manuel Turizo & Kapo,2025-10-06,2025-11-27,53,13,2025-10-13,7,1,True,29,44,Decline,31.0,35.4,single,False,230073.0,1
+acróstico||shakira,Acróstico,Shakira,2024-05-18,2024-07-09,53,1,2024-05-19,1,1,False,3,50,Decline,1.8,48.0,single,False,170785.0,1
+despechá||rosalía,DESPECHÁ,ROSALÍA,2024-05-22,2025-01-02,51,39,2024-06-12,21,8,False,43,49,Decline,44.6,49.6,album,False,156787.0,24
+potra salvaje||isabel aaiún,Potra Salvaje,Isabel Aaiún,2025-07-07,2025-08-28,50,14,2025-07-18,11,1,False,48,49,Decline,44.6,44.0,album,False,199624.0,10
+s91||karol g,S91,KAROL G,2024-07-16,2024-09-04,49,21,2024-08-13,28,2,False,49,48,Decline,40.8,45.4,single,False,173005.0,1
+hibiki||bad bunny,HIBIKI,Bad Bunny,2024-10-14,2024-12-01,49,2,2024-10-14,0,1,False,2,49,Decline,3.2,46.0,album,True,208000.0,22
+la última||quevedo,LA ÚLTIMA,Quevedo,2025-02-03,2025-03-23,48,1,2025-02-03,0,1,False,1,43,Decline,1.0,44.0,single,False,170322.0,1
+die with a smile||lady gaga,Die With A Smile,Lady Gaga & Bruno Mars,2025-08-31,2025-11-23,48,29,2025-11-15,76,6,False,50,37,Mature,47.0,37.6,single,False,251667.0,1
+gatitas sandungueras vol.1||alvaro diaz,GATITAS SANDUNGUERAS VOL.1,Alvaro Diaz,2025-05-19,2025-07-03,46,12,2025-06-12,24,1,False,30,40,Decline,32.2,36.6,album,False,131853.0,20
+gitana (feat. bryartz)||pablo chill-e,Gitana (feat. Bryartz),Pablo Chill-E,2025-05-03,2025-06-17,45,15,2025-05-17,14,1,False,50,47,Decline,35.8,45.0,album,True,221714.0,8
+pasajero||mora,PASAJERO,Mora,2024-08-30,2024-10-13,45,4,2024-08-30,0,1,False,4,36,Decline,7.6,41.8,album,False,149538.0,15
+mamichula - con nicki nicole||trueno,Mamichula - con Nicki Nicole,Trueno,2025-02-18,2025-04-05,44,7,2025-03-04,14,1,False,49,50,Decline,34.6,47.2,album,False,219201.0,10
+extasisssssss||saiko,Extasisssssss,Saiko,2024-12-20,2025-01-31,43,18,2024-12-22,2,1,False,37,49,Decline,24.4,42.8,album,False,116666.0,7
+mi lova||bad gyal,Mi Lova,Bad Gyal & Myke Towers,2024-07-09,2024-08-18,41,14,2024-07-09,0,1,False,14,50,Decline,19.8,49.4,single,True,220173.0,1
+69||nicky jam,69,Nicky Jam & Feid,2024-05-21,2024-06-30,41,22,2024-05-31,10,1,False,39,49,Decline,36.8,47.4,single,True,221935.0,1
+piribiri||jc reyes,PIRIBIRI,JC Reyes & Pedro Calderon,2024-08-09,2024-09-29,41,37,2024-09-17,39,3,False,49,45,Mature,47.2,47.0,single,False,176727.0,1
+passoa||jhayco,Passoa,JHAYCO & Kapo,2025-08-17,2025-09-27,40,19,2025-08-26,9,2,False,36,44,Decline,37.6,37.4,single,False,309280.0,1
+ia||clarent,IA,Clarent,2025-10-20,2025-11-27,39,1,2025-11-09,20,1,True,19,9,Mature,11.6,10.2,single,True,171428.0,1
+degenere 👑 (feat. benny blanco)||myke towers,DEGENERE 👑 (feat. benny blanco),Myke Towers,2025-10-20,2025-11-27,39,1,2025-10-25,5,1,True,9,10,Peak,4.2,10.4,album,True,130880.0,30
+rapapa||jc reyes,RAPAPA,JC Reyes,2025-10-20,2025-11-26,38,8,2025-11-01,12,1,False,28,50,Decline,33.8,40.0,single,False,120888.0,6
+tuya||rosalía,TUYA,ROSALÍA,2024-06-11,2024-07-18,38,6,2024-06-11,0,1,False,6,45,Decline,10.8,45.2,single,True,154551.0,1
+sorry 4 that much||feid,SORRY 4 THAT MUCH,Feid,2025-06-09,2025-07-17,38,9,2025-06-17,8,1,False,43,48,Decline,26.6,42.2,single,True,207746.0,1
+x'clusivo||gonzy,X'CLUSIVO,Gonzy,2025-01-31,2025-03-09,38,3,2025-03-02,30,1,False,41,49,Decline,28.8,44.0,single,True,175586.0,1
+la jumpa||arcángel,La Jumpa,Arcángel,2024-05-18,2024-06-23,37,36,2024-05-29,11,1,False,42,48,Decline,40.4,47.2,album,True,255693.0,18
+un preview||bad bunny,UN PREVIEW,Bad Bunny,2024-09-27,2024-11-02,37,1,2024-09-27,0,1,False,1,49,Decline,3.2,47.0,album,True,165582.0,22
+star||jc reyes,STAR,JC Reyes,2025-10-20,2025-11-27,37,7,2025-11-15,26,2,True,50,21,Growth,34.2,21.2,single,False,156000.0,6
+fina||bad bunny,FINA,Bad Bunny,2024-10-14,2024-11-18,36,4,2024-10-14,0,1,False,4,49,Decline,6.2,45.2,album,True,216327.0,22
+empelotica||lenny tavárez,EMPELOTICA,Lenny Tavárez & Feid,2025-02-25,2025-04-06,36,16,2025-03-03,6,2,False,33,47,Decline,27.4,45.8,single,True,190322.0,1
+fruto||bizarrap,Fruto,Bizarrap & Milo j,2024-10-07,2024-11-11,36,12,2024-10-12,5,1,False,25,50,Decline,17.4,40.4,single,False,132294.0,5
+pedro||jaxomy,Pedro,Jaxomy & Agatino Romero & Raffaella Carrà,2025-04-14,2025-05-21,35,14,2025-04-21,7,2,False,46,49,Decline,38.6,45.4,single,False,144846.0,1
+alucin||eugenio esquivel,Alucin,Eugenio Esquivel & Grupo Marca Registrada & Sebastian Esquivel,2025-01-13,2025-04-05,35,21,2025-03-22,68,5,False,48,33,Decline,42.8,31.6,single,True,197114.0,1
+como camarón||estopa,Como Camarón,Estopa,2024-11-29,2025-02-21,35,32,2025-01-03,35,3,False,49,50,Decline,44.4,47.2,album,False,202026.0,12
+thunder y lightning||bad bunny,THUNDER Y LIGHTNING,Bad Bunny,2024-10-14,2024-11-17,35,14,2024-10-14,0,1,False,14,47,Decline,15.2,48.2,album,True,217133.0,22
+contigo (with tiësto)||karol g,CONTIGO (with Tiësto),KAROL G & Tiësto,2025-02-17,2025-03-24,35,13,2025-02-18,1,1,False,19,50,Decline,14.6,44.6,single,False,192786.0,1
+thalía - remix||cyril kamer,Thalía - Remix,Cyril Kamer & Rvfv & Polimá Westcoast,2025-07-18,2025-08-23,34,25,2025-08-04,17,1,False,50,47,Decline,47.6,46.0,single,False,230857.0,1
+akureyri||aitana,Akureyri,Aitana & Sebastian Yatra,2025-04-28,2025-06-01,34,10,2025-04-28,0,1,False,10,49,Decline,11.8,45.8,single,False,194400.0,1
+corazón roto - remix||brray,Corazón Roto - Remix,Brray & Jhayco & Ryan Castro,2024-08-10,2024-09-13,33,26,2024-09-09,30,2,False,49,44,Mature,45.8,33.4,single,True,275040.0,1
+mojabi ghost||tainy,MOJABI GHOST,Tainy,2024-07-02,2024-08-03,33,6,2024-07-02,0,1,False,6,50,Decline,9.6,45.8,album,True,232131.0,19
+vista al mar||quevedo,VISTA AL MAR,Quevedo,2024-05-21,2024-07-29,33,43,2024-05-30,9,3,False,50,50,Mature,48.2,49.6,album,False,180672.0,16
+tqmqa||eladio carrion,TQMQA,Eladio Carrion,2024-12-17,2025-01-26,32,15,2025-01-21,35,2,False,47,48,Decline,40.4,38.8,single,False,169911.0,1
+miamor||aitana,miamor,Aitana & Rels B,2024-08-26,2024-09-26,32,4,2024-08-26,0,1,False,4,37,Decline,13.4,39.0,single,False,159360.0,1
+pacto (feat. luar la l)||jay wheeler,Pacto (feat. Luar La L),Jay Wheeler,2024-06-01,2024-07-01,31,38,2024-06-22,21,1,False,49,46,Mature,45.8,44.0,album,True,284021.0,9
+la inocente||mora,LA INOCENTE,Mora,2024-05-30,2024-08-11,31,45,2024-06-21,22,6,False,49,50,Mature,48.6,49.2,album,True,202173.0,15
+si sabe ferxxo||blessd,SI SABE FERXXO,Blessd,2025-01-28,2025-02-28,31,27,2025-02-01,4,1,False,50,50,Decline,37.4,47.6,album,True,152500.0,14
+besos (with kidd keo & neelo)||swaggglock,BESOS (with Kidd Keo & Neelo),SwaggGlock & Kidd Keo & Neelo,2024-09-14,2024-10-13,30,22,2024-09-19,5,1,False,38,37,Decline,34.0,37.6,single,True,172852.0,1
+quizás si quizás no||alvaro diaz,QUIZÁS SI QUIZÁS NO,Alvaro Diaz & Quevedo,2024-11-25,2024-12-23,29,13,2024-11-25,0,1,False,13,47,Decline,18.2,46.8,single,False,203213.0,1
+"peso pluma: bzrp music sessions, vol. 55||bizarrap","Peso Pluma: Bzrp Music Sessions, Vol. 55",Bizarrap & Peso Pluma,2024-06-03,2024-07-01,29,2,2024-06-03,0,1,False,2,47,Decline,2.0,43.8,single,True,188361.0,1
+bad boy||chris jedi,BAD BOY,Chris Jedi & Gaby Music & Dei V,2025-02-11,2025-03-10,28,16,2025-02-11,0,1,False,16,45,Decline,25.6,33.2,single,True,235146.0,1
+perdió este culo||bad gyal,Perdió Este Culo,Bad Gyal,2025-01-28,2025-02-24,28,18,2025-01-31,3,1,False,21,44,Decline,21.6,42.6,album,True,159253.0,15
+chorrito pa las animas||feid,CHORRITO PA LAS ANIMAS,Feid,2024-05-18,2024-06-14,28,32,2024-05-18,0,1,False,32,48,Mature,35.6,41.4,single,True,168133.0,6
+hablame claro||yandel,Hablame Claro,Yandel & Feid,2025-09-16,2025-10-13,28,5,2025-09-25,9,1,False,37,47,Decline,29.8,43.0,single,True,154969.0,1
+la nena||lyanno,LA NENA,Lyanno & Rauw Alejandro,2025-04-21,2025-05-25,27,25,2025-04-27,6,2,False,47,48,Decline,41.4,48.0,single,True,200040.0,1
+un x100to||grupo frontera,un x100to,Grupo Frontera & Bad Bunny,2024-05-18,2024-06-14,27,31,2024-05-21,3,1,False,34,50,Decline,33.8,49.4,single,False,194563.0,1
+my love||de la ghetto,My Love,De La Ghetto & Quevedo,2024-06-04,2024-07-01,27,36,2024-06-15,11,1,False,42,49,Mature,43.4,44.0,single,False,214123.0,1
+copa vacía||shakira,Copa Vacía,Shakira & Manuel Turizo,2024-07-02,2024-07-28,27,16,2024-07-02,0,1,False,16,50,Decline,20.8,48.4,single,False,173547.0,1
+corleone||saiko,CORLEONE,Saiko,2024-12-17,2025-01-15,27,16,2024-12-21,4,2,False,32,49,Decline,25.4,47.6,album,False,192000.0,7
+el malo||eladio carrion,El Malo,Eladio Carrion,2025-01-21,2025-02-17,27,20,2025-01-25,4,1,False,24,39,Decline,30.8,40.6,album,False,209655.0,17
+yo sé||yan block,Yo sé,Yan Block & TORRRES,2025-11-01,2025-11-27,26,8,2025-11-22,21,1,True,49,20,Growth,43.2,19.4,single,True,129705.0,1
+2xll||jc reyes,2xLL,JC Reyes & YOVNGCHIMI & Slayter,2025-07-12,2025-08-09,26,35,2025-07-23,11,2,False,50,47,Decline,44.0,48.0,single,False,178909.0,1
+perreo lento||chris jedi,PERREO LENTO,Chris Jedi & Gaby Music & Dei V,2025-03-02,2025-03-29,26,28,2025-03-07,5,1,False,43,49,Decline,38.6,44.6,single,True,156640.0,5
+duro||quevedo,DURO,Quevedo,2025-11-02,2025-11-27,26,1,2025-11-02,0,1,True,1,13,Peak,2.2,13.2,single,False,162204.0,1
+polaris||saiko,Polaris,Saiko,2024-05-18,2024-06-11,25,22,2024-06-10,23,1,False,35,46,Mature,38.4,29.8,single,True,192122.0,3
+diabla||los diozes,DIABLA,Los Diozes,2025-10-27,2025-11-20,25,17,2025-11-03,7,1,False,50,49,Decline,34.2,41.6,album,True,217945.0,8
+nueva era||duki,Nueva Era,Duki,2025-11-03,2025-11-27,25,3,2025-11-08,5,1,True,8,30,Peak,6.8,27.4,album,True,217547.0,15
+falsos recuerdos||abraham mateo,Falsos Recuerdos,Abraham Mateo & Omar Montes,2025-02-01,2025-02-25,24,32,2025-02-08,7,1,False,50,50,Decline,49.4,45.8,single,False,191414.0,1
+espresso||sabrina carpenter,Espresso,Sabrina Carpenter,2025-06-09,2025-07-03,24,39,2025-06-28,19,1,False,49,43,Mature,43.8,42.8,single,True,175459.0,1
+mi nena remix||maikel delacalle,Mi Nena Remix,Maikel Delacalle & Quevedo,2024-05-18,2024-06-10,24,26,2024-05-19,1,1,False,28,39,Decline,27.6,37.2,single,False,220000.0,1
+no has cambiado||baby rasta,No Has Cambiado,Baby Rasta & Noriel & Hades66,2025-10-13,2025-11-27,24,11,2025-10-15,2,4,True,45,40,Decline,32.2,37.4,single,True,276404.0,1
+se pone las nike||cano,Se Pone Las Nike,Cano,2025-11-06,2025-11-27,22,6,2025-11-14,8,1,True,49,12,Peak,32.2,14.2,album,False,159375.0,10
+mi ex tenía razón||karol g,MI EX TENÍA RAZÓN,KAROL G,2024-08-13,2025-07-31,22,16,2024-08-13,0,2,False,16,47,Decline,24.0,44.4,album,False,154374.0,9
+como suenan las estrellas||saiko,COMO SUENAN LAS ESTRELLAS,SAIKO,2025-04-28,2025-05-19,22,24,2025-04-30,2,1,False,28,48,Decline,28.0,43.4,album,False,138677.0,16
+no te quieren conmigo - remix||gaby music,No Te Quieren Conmigo - Remix,Gaby Music & Anuel AA & Luar La L,2025-04-07,2025-04-27,21,17,2025-04-07,0,1,False,17,47,Decline,29.2,44.2,single,False,328226.0,1
+que te vaya bien||rvfv,Que te vaya bien,Rvfv,2024-05-18,2024-06-07,21,26,2024-05-18,0,1,False,26,46,Decline,31.6,44.4,single,False,204960.0,1
+la sevillana||omar montes,LA SEVILLANA,Omar Montes,2025-04-14,2025-05-04,21,3,2025-04-20,6,1,False,19,9,Mature,12.8,9.0,single,False,220346.0,1
+zorra||nebulossa,ZORRA,Nebulossa,2025-02-05,2025-05-18,21,8,2025-02-05,0,2,False,8,50,Decline,9.2,37.0,single,True,183577.0,1
+i like the way you kiss me||artemas,i like the way you kiss me,Artemas,2025-04-04,2025-05-02,21,19,2025-04-18,14,3,False,48,50,Decline,40.4,31.4,single,False,142514.0,1
+0 confianza||rvfv,0 CONFIANZA,Rvfv,2025-06-02,2025-06-23,20,23,2025-06-07,5,2,False,40,42,Decline,28.4,35.4,album,False,217500.0,20
+all i want for christmas is you||mariah carey,All I Want for Christmas Is You,Mariah Carey,2024-12-03,2025-01-02,20,1,2024-12-25,22,4,False,49,45,Decline,36.0,19.4,album,False,241106.0,10
+sangre y fe||cruz cafuné,Sangre y Fe,Cruz Cafuné,2024-05-28,2024-06-16,20,6,2024-05-28,0,1,False,6,50,Decline,9.4,48.8,album,True,231500.0,23
+haz lo que quieras conmigo||walls,haz lo que quieras conmigo,Walls,2025-09-22,2025-10-19,20,33,2025-09-22,0,3,False,33,47,Decline,44.4,43.6,single,False,208603.0,1
+imperio||duki,Imperio,Duki,2025-11-03,2025-11-23,19,15,2025-11-09,6,2,False,22,49,Decline,24.4,47.8,album,True,168711.0,15
+pasiempre||tainy,PASIEMPRE,Tainy,2024-07-02,2024-07-20,19,21,2024-07-05,3,1,False,24,50,Decline,28.8,45.4,album,True,355795.0,19
+flowers||miley cyrus,Flowers,Miley Cyrus,2024-05-18,2024-06-06,18,44,2024-05-19,1,2,False,48,50,Mature,46.4,46.8,album,False,200600.0,13
+57||karol g,57,KAROL G & Feid & DFZM,2025-11-10,2025-11-27,18,8,2025-11-10,0,1,True,8,41,Peak,10.0,34.0,single,True,298130.0,1
+andando||morad,Andando,Morad,2024-05-18,2024-06-03,17,34,2024-05-19,1,1,False,40,50,Mature,39.2,43.6,album,True,261713.0,19
+remix exclusivo||feid,REMIX EXCLUSIVO,Feid,2024-05-18,2024-06-04,17,43,2024-05-20,2,1,False,50,49,Mature,46.8,48.2,single,True,206946.0,1
+la fiesta||pedro capó,La Fiesta,Pedro Capó,2024-05-18,2024-06-27,17,30,2024-05-20,2,3,False,36,50,Decline,35.8,49.0,album,False,201044.0,10
+the emptiness machine||linkin park,The Emptiness Machine,Linkin Park,2025-09-11,2025-10-02,17,30,2025-09-13,2,2,False,36,46,Decline,31.6,40.2,single,True,190427.0,1
+un desperdicio||rels b,Un Desperdicio,Rels B,2025-04-28,2025-05-15,16,29,2025-05-08,10,2,False,35,44,Decline,32.8,43.8,album,False,223783.0,13
+tattoo||loreen,Tattoo,Loreen,2024-05-18,2024-06-02,16,21,2024-05-18,0,1,False,21,48,Decline,28.4,44.4,single,False,183374.0,1
+la baby||brytiago,La Baby,Brytiago,2024-11-03,2024-12-02,16,3,2024-11-30,27,3,False,42,12,Decline,41.6,21.8,single,True,161333.0,1
+se grita||morad,Se Grita,Morad,2024-07-21,2024-08-05,16,46,2024-07-25,4,1,False,50,49,Mature,47.8,47.6,album,True,259627.0,19
+mirame||blessd,Mirame,Blessd & Ovy On The Drums,2025-07-15,2025-07-30,16,13,2025-07-19,4,1,False,31,29,Decline,23.8,33.0,single,True,157453.0,1
+conexión||cano,Conexión,Cano,2025-10-25,2025-11-14,16,27,2025-10-27,2,2,False,46,47,Decline,35.8,48.6,album,False,188160.0,10
+a new star (2 0 2 4)||rels b,a new star (2 0 2 4),Rels B,2025-05-09,2025-05-30,16,32,2025-05-16,7,3,False,48,50,Decline,42.2,43.0,album,True,142235.0,13
+telefono nuevo||bad bunny,TELEFONO NUEVO,Bad Bunny,2024-10-14,2024-10-28,15,9,2024-10-14,0,1,False,9,50,Decline,13.4,46.0,album,True,354784.0,22
+nadie sabe||bad bunny,NADIE SABE,Bad Bunny,2024-10-14,2024-10-28,15,3,2024-10-14,0,1,False,3,46,Decline,8.8,42.0,album,True,379058.0,22
+eroticaaaaaaa||gonzy,EROTICAAAAAAA,Gonzy,2025-10-13,2025-10-31,15,38,2025-10-25,12,3,False,49,44,Mature,47.4,44.0,album,True,169666.0,18
+baby nueva||bad bunny,BABY NUEVA,Bad Bunny,2024-10-14,2024-10-28,15,12,2024-10-14,0,1,False,12,47,Decline,16.2,44.8,album,True,240773.0,22
+enamórate||nicki nicole,Enamórate,Nicki Nicole & Bad Gyal,2024-11-16,2024-12-01,15,31,2024-11-18,2,1,False,38,46,Mature,40.2,39.6,single,False,147785.0,1
+amanece||anuel aa,Amanece,Anuel AA & Haze,2024-05-25,2025-07-06,15,47,2024-06-23,29,3,False,50,48,Mature,48.6,49.0,single,False,190004.0,1
+cupido||engel montaz,Cupido,Engel Montaz & Kuv507 & Latinnites Music,2025-04-18,2025-06-05,15,22,2025-04-23,5,3,False,50,44,Decline,42.4,40.4,single,False,215000.0,1
+cúrame||rauw alejandro,Cúrame,Rauw Alejandro,2025-08-01,2025-08-16,15,41,2025-08-10,9,1,False,46,45,Mature,44.6,44.6,album,True,164705.0,14
+whisky||samuel g,Whisky,Samuel G & Oscar el Ruso & Aissa,2025-07-17,2025-07-31,15,30,2025-07-21,4,1,False,41,50,Mature,33.6,39.8,single,False,305265.0,1
+capri sun||b10,Capri Sun,B10 & Kilvertz,2025-07-31,2025-08-14,14,34,2025-08-05,5,1,False,46,50,Decline,40.6,45.6,single,False,168727.0,1
+media luna||mora,MEDIA LUNA,Mora,2024-08-30,2024-09-21,14,5,2024-08-30,0,2,False,5,50,Decline,17.6,50.0,album,False,134948.0,15
+omega (feat. ralphie choo)||rosalía,Omega (feat. Ralphie Choo),ROSALÍA,2025-09-27,2025-10-10,14,3,2025-09-27,0,1,False,3,49,Decline,11.8,43.2,single,False,169500.0,1
+k-pop||travis scott,K-POP,Travis Scott & Bad Bunny & The Weeknd,2024-07-23,2024-08-05,14,21,2024-07-23,0,1,False,21,50,Decline,26.0,42.4,single,True,185220.0,1
+new woman (feat. rosalía)||lisa,New Woman (feat. ROSALÍA),LISA & ROSALÍA,2025-08-17,2025-08-30,14,15,2025-08-17,0,1,False,15,49,Decline,20.6,43.8,single,False,179789.0,1
+tacos gucci||anuel aa,Tacos Gucci,Anuel AA,2025-02-18,2025-03-05,13,19,2025-02-22,4,2,False,32,49,Decline,28.6,39.4,single,True,207157.0,1
+hay lupita||megan koffe,Hay Lupita,Megan Koffe,2025-06-28,2025-07-10,13,30,2025-07-08,10,1,False,43,32,Mature,36.4,33.0,single,True,108855.0,1
+xxx_rosario_xxx||saiko,Xxx_Rosario_xxX,Saiko,2024-12-24,2025-01-05,13,23,2024-12-24,0,1,False,23,42,Decline,34.6,37.2,album,True,188936.0,7
+es un secreto||plan b,Es un Secreto,Plan B,2025-06-22,2025-07-04,13,37,2025-06-30,8,1,False,48,43,Mature,44.8,40.2,album,False,192120.0,15
+bandidona||saiko,Bandidona,Saiko,2024-10-29,2024-11-10,13,20,2024-10-29,0,1,False,20,48,Decline,23.4,43.2,single,False,160941.0,1
+"vvs switch (feat. hades66, luar la l & cdobleta) - remix||pressure 9x19","VVS Switch (feat. Hades66, Luar La L & CDobleta) - Remix",Pressure 9X19 & Anuel AA & YOVNGCHIMI,2025-03-17,2025-03-30,13,13,2025-03-17,0,1,False,13,50,Decline,22.2,43.6,single,True,555071.0,1
+gran día||mau y ricky,Gran Día,Mau y Ricky & Guaynaa,2025-05-16,2025-06-01,13,17,2025-05-31,15,3,False,48,21,Decline,44.0,33.8,single,False,193840.0,1
+imagínate||danny ocean,Imagínate,Danny Ocean & Kapo,2025-11-15,2025-11-27,13,15,2025-11-23,8,1,True,45,32,Growth,42.8,28.4,single,True,170365.0,1
+bubalu||feid,BUBALU,Feid,2024-09-24,2024-10-06,13,21,2024-09-25,1,1,False,23,44,Decline,28.6,40.4,album,False,228253.0,15
+lunch||billie eilish,LUNCH,Billie Eilish,2025-05-19,2025-05-30,12,20,2025-05-25,6,1,False,34,44,Decline,38.0,35.0,album,False,179586.0,10
+luna||saiko,LUNA,SAIKO,2025-04-28,2025-05-09,12,9,2025-04-28,0,1,False,9,47,Decline,16.0,41.8,album,False,240923.0,16
+gangster (pqfnedg)||ovy on the drums,GANGSTER (PQFNEDG),Ovy On The Drums & Quevedo & Yandel,2024-10-21,2024-11-01,12,15,2024-10-21,0,1,False,15,46,Decline,23.8,45.2,single,True,215470.0,1
+el condenao||lola indigo,EL CONDENAO,Lola Indigo,2024-12-17,2025-01-04,12,35,2024-12-22,5,3,False,49,49,Decline,42.8,47.0,album,False,144829.0,7
+doblexxó||j balvin,Doblexxó,J Balvin,2025-08-10,2025-08-23,12,33,2025-08-10,0,2,False,33,46,Decline,40.8,46.4,album,True,176720.0,15
+número telefónico||saiko,NÚMERO TELEFÓNICO,SAIKO,2025-04-28,2025-05-09,12,14,2025-04-28,0,1,False,14,49,Decline,21.2,42.2,album,True,190000.0,16
+besitos bb 2.0||el perla,Besitos BB 2.0,El Perla & Omar Montes & SAIKO,2025-10-16,2025-10-31,11,9,2025-10-16,0,2,False,9,24,Decline,23.8,33.2,single,True,233693.0,1
+khé?||rauw alejandro,Khé?,Rauw Alejandro,2025-11-17,2025-11-27,11,8,2025-11-23,6,1,True,18,11,Mature,13.6,15.0,album,False,206066.0,18
+se fue||rauw alejandro,Se Fue,Rauw Alejandro,2025-11-17,2025-11-27,11,5,2025-11-17,0,1,True,5,24,Peak,6.8,20.8,album,False,240179.0,18
+en to lao||haze,En To Lao,Haze & Jhayco,2024-06-15,2024-07-01,11,45,2024-07-01,16,2,False,47,45,Mature,48.2,48.2,single,True,195033.0,1
+no estuviste en lo malo||morad,No Estuviste En Lo Malo,Morad,2024-05-18,2024-06-23,11,46,2024-05-31,13,4,False,47,50,Mature,48.4,48.4,album,False,247680.0,19
+te menti||ozuna,Te Menti,Ozuna & Saiko & Ovy On The Drums,2024-09-19,2024-09-29,11,38,2024-09-20,1,1,False,44,50,Decline,40.4,50.0,single,False,187129.0,1
+"besame (feat. tiago pzk, khea & neo pistea) - remix||bhavi","BESAME (feat. Tiago PZK, Khea & Neo Pistea) - Remix",Bhavi & Seven Kayne & Milo j,2025-04-24,2025-05-06,11,28,2025-04-26,2,1,False,46,49,Decline,37.4,47.0,single,True,284308.0,1
+100xciento||foreign teck,100xCiento,Foreign Teck & Eladio Carrion & De La Ghetto,2025-04-30,2025-05-15,11,13,2025-05-11,11,3,False,42,37,Decline,32.0,24.4,single,True,219682.0,1
+pólvora||mora,PÓLVORA,Mora,2024-08-30,2024-09-09,11,8,2024-08-30,0,1,False,8,49,Decline,20.2,44.4,album,True,185326.0,15
+qué pasaría...||rauw alejandro,Qué Pasaría...,Rauw Alejandro,2025-11-17,2025-11-27,11,1,2025-11-17,0,1,True,1,7,Peak,2.0,7.4,album,True,191018.0,18
+la baby||tainy,LA BABY,Tainy,2024-07-02,2024-07-12,11,25,2024-07-02,0,1,False,25,47,Decline,37.2,47.4,album,False,182857.0,19
+el jefe||shakira,El Jefe,Shakira & Fuerza Regida,2024-09-24,2024-10-03,10,31,2024-09-27,3,1,False,35,48,Decline,35.2,43.4,single,True,170297.0,1
+las bratz (remix)||aissa,Las Bratz (Remix),Aissa & JC Reyes & Saiko,2024-05-18,2024-05-27,10,44,2024-05-20,2,1,False,49,47,Mature,46.6,47.2,single,True,444631.0,1
+rosas||la oreja de van gogh,Rosas,La Oreja de Van Gogh,2025-10-17,2025-10-26,10,30,2025-10-19,2,1,False,38,50,Decline,38.2,46.8,album,False,237026.0,12
+memorias||mora,MEMORIAS,Mora,2024-05-18,2024-05-27,10,39,2024-05-23,5,1,False,43,43,Mature,42.0,42.2,album,False,228750.0,15
+mientras me curo del cora||karol g,MIENTRAS ME CURO DEL CORA,KAROL G,2025-07-24,2025-08-02,10,37,2025-07-28,4,1,False,47,50,Decline,42.2,47.6,album,False,164386.0,17
+constelación||duki,Constelación,Duki,2025-11-01,2025-11-10,10,26,2025-11-03,2,1,False,29,43,Mature,32.2,33.0,album,False,200631.0,15
+déjame entrar||rauw alejandro,Déjame Entrar,Rauw Alejandro,2025-07-25,2025-11-23,9,17,2025-11-17,115,2,False,47,47,Decline,35.0,39.0,album,True,254705.0,18
+colmillo||tainy,COLMILLO,Tainy,2024-10-19,2024-11-14,9,18,2024-11-10,22,2,False,44,33,Decline,38.6,29.2,album,True,265999.0,20
+sport+ rmx||clarent,Sport+ RMX,Clarent & Myke Towers,2025-08-15,2025-08-23,9,47,2025-08-17,2,1,False,48,48,Mature,48.2,49.2,single,True,219813.0,1
+diablita (feat. yovngchimi)||myke towers,DIABLITA (feat. YOVNGCHIMI),Myke Towers,2025-08-24,2025-09-04,9,34,2025-08-24,0,2,False,34,49,Mature,40.0,43.2,album,True,185960.0,20
+fortnight (feat. post malone)||taylor swift,Fortnight (feat. Post Malone),Taylor Swift,2025-04-21,2025-04-30,9,24,2025-04-24,3,1,False,38,46,Decline,30.6,35.2,album,False,228965.0,16
+4to 23||aitana,4TO 23,Aitana,2025-07-07,2025-07-16,9,17,2025-07-07,0,1,False,17,50,Decline,26.6,43.8,single,False,168320.0,1
+please please please||sabrina carpenter,Please Please Please,Sabrina Carpenter,2025-06-12,2025-06-20,9,33,2025-06-18,6,1,False,39,44,Mature,39.8,39.6,single,True,186365.0,2
+bailando bachata||chayanne,Bailando Bachata,Chayanne,2025-05-13,2025-06-02,9,45,2025-06-01,19,2,False,50,46,Mature,49.0,47.4,album,False,170809.0,9
+rockstar 2.0||duki,RoCKSTAR 2.0,Duki,2024-06-24,2024-07-02,9,14,2024-06-24,0,1,False,14,43,Decline,15.8,26.6,album,True,173729.0,14
+chula||jc reyes,CHULA,JC Reyes,2024-12-28,2025-01-20,8,49,2025-01-17,20,2,False,50,49,Mature,49.8,49.4,single,False,152842.0,1
+mercedes carota||bad bunny,MERCEDES CAROTA,Bad Bunny,2024-10-14,2024-10-21,8,17,2024-10-14,0,1,False,17,49,Decline,25.2,39.8,album,True,202635.0,22
+"natanael cano: bzrp music sessions, vol. 59||bizarrap","Natanael Cano: Bzrp Music Sessions, Vol. 59",Bizarrap & Natanael Cano,2025-04-06,2025-04-13,8,32,2025-04-07,1,1,False,34,47,Mature,37.6,42.0,single,True,155888.0,1
+dubai||trueno,DUBAI,Trueno & Beny Jr,2024-06-15,2024-06-22,8,47,2024-06-17,2,1,False,50,50,Mature,48.8,49.2,single,False,146000.0,1
+mr. october||bad bunny,MR. OCTOBER,Bad Bunny,2024-10-14,2024-10-21,8,7,2024-10-14,0,1,False,7,46,Decline,15.2,31.4,album,True,189258.0,22
+3 caídas||saiko,3 CAÍDAS,SAIKO,2025-04-28,2025-05-05,8,13,2025-04-28,0,1,False,13,47,Decline,23.6,37.4,album,False,251565.0,16
+yo tengo un novio||lola indigo,YO TENGO UN NOVIO,Lola Indigo,2024-12-17,2024-12-24,8,18,2024-12-21,4,1,False,42,50,Mature,35.0,26.0,album,False,144424.0,7
+cometa halley||saiko,COMETA HALLEY,SAIKO,2025-04-28,2025-05-05,8,24,2025-04-28,0,1,False,24,48,Decline,28.8,37.0,album,True,230549.0,16
+vida de rock||duki,Vida De Rock,Duki,2025-11-03,2025-11-10,8,34,2025-11-07,4,1,False,36,48,Mature,39.4,39.0,album,True,181503.0,15
+cybertruck||bad bunny,CYBERTRUCK,Bad Bunny,2024-10-14,2024-10-21,8,8,2024-10-14,0,1,False,8,48,Decline,17.2,34.4,album,True,191959.0,22
+58||jhayco,58,JHAYCO,2025-09-08,2025-09-18,8,35,2025-09-08,0,2,False,35,45,Mature,42.6,45.0,album,False,287586.0,29
+alegría||tiago pzk,Alegría,Tiago PZK,2025-09-28,2025-10-05,8,8,2025-10-02,4,1,False,48,48,Mature,18.8,16.8,album,False,165054.0,14
+que me lleve el aire||luis cortés,Que Me Lleve el Aire,Luis Cortés,2025-10-10,2025-10-17,8,42,2025-10-13,3,1,False,50,48,Mature,45.8,46.2,single,False,170172.0,1
+we can't be friends (wait for your love)||ariana grande,we can't be friends (wait for your love),Ariana Grande,2025-03-11,2025-03-20,8,31,2025-03-13,2,1,False,46,47,Decline,38.0,41.8,album,False,228639.0,13
+flow violento - remix||yosoyplex,Flow Violento - Remix,YoSoyPlex & Ruven,2024-05-30,2024-06-20,8,46,2024-06-06,7,3,False,47,46,Mature,48.0,48.2,single,True,166533.0,1
+acho pr||bad bunny,ACHO PR,Bad Bunny,2024-10-14,2024-10-20,7,15,2024-10-14,0,1,False,15,48,New Entry,23.8,36.6,album,True,359647.0,22
+mala suerte||lola indigo,MALA SUERTE,Lola Indigo & DELLAFUENTE,2024-09-03,2024-09-09,7,32,2024-09-06,3,1,False,36,44,New Entry,35.2,36.2,single,False,215142.0,1
+apt.||rosé,APT.,ROSÉ & Bruno Mars,2025-10-23,2025-11-01,7,42,2025-10-30,7,2,False,45,46,New Entry,44.4,44.4,single,False,169917.0,1
+quickie||dei v,Quickie,Dei V,2025-11-19,2025-11-25,7,31,2025-11-23,4,1,False,49,50,New Entry,39.4,41.6,single,True,123673.0,1
+tú con él||rauw alejandro,Tú Con Él,Rauw Alejandro,2025-11-17,2025-11-23,7,12,2025-11-17,0,1,False,12,33,New Entry,21.4,28.0,album,False,289131.0,18
+toy en el mic||bizarrap,Toy en el Mic,Bizarrap & Milo j,2024-10-07,2024-10-13,7,24,2024-10-10,3,1,False,39,35,New Entry,27.4,27.2,single,True,137053.0,5
+gracias por nada||bad bunny,GRACIAS POR NADA,Bad Bunny,2024-10-14,2024-10-20,7,11,2024-10-14,0,1,False,11,47,New Entry,21.4,35.4,album,True,177450.0,22
+buscarte lejos||duki,Buscarte Lejos,Duki,2025-11-03,2025-11-09,7,28,2025-11-06,3,1,False,33,49,New Entry,35.2,36.2,album,False,194447.0,15
+houdini||dua lipa,Houdini,Dua Lipa,2024-11-11,2024-11-17,7,23,2024-11-11,0,1,False,23,50,New Entry,37.0,43.6,single,False,185917.0,1
+los pits||bad bunny,LOS PITS,Bad Bunny,2024-10-14,2024-10-20,7,20,2024-10-14,0,1,False,20,50,New Entry,27.8,39.4,album,True,250851.0,22
+revolú||rauw alejandro,Revolú,Rauw Alejandro,2025-11-17,2025-11-23,7,10,2025-11-17,0,1,False,10,29,New Entry,21.8,28.0,album,True,215511.0,18
+rápido||mora,RÁPIDO,Mora,2024-05-18,2024-05-24,7,41,2024-05-18,0,1,False,41,44,New Entry,44.0,45.0,single,True,182857.0,1
+"yes, and?||ariana grande","yes, and?",Ariana Grande,2025-01-14,2025-01-20,7,30,2025-01-18,4,1,False,37,40,New Entry,34.4,34.8,single,True,214994.0,1
+no soy eterno||bizarrap,No soy Eterno,Bizarrap & Milo j,2024-10-07,2024-10-13,7,27,2024-10-10,3,1,False,42,45,New Entry,33.6,32.4,single,False,151468.0,5
+chihiro||billie eilish,CHIHIRO,Billie Eilish,2025-05-19,2025-05-25,7,39,2025-05-19,0,1,False,39,47,New Entry,45.4,46.6,album,False,303440.0,10
+vente conmigo||feid,VENTE CONMIGO,Feid,2024-08-06,2024-08-12,7,22,2024-08-06,0,1,False,22,50,New Entry,29.6,40.0,single,False,186000.0,1
+ni me conozco||rauw alejandro,Ni Me Conozco,Rauw Alejandro,2025-11-17,2025-11-22,6,26,2025-11-17,0,1,False,26,50,New Entry,35.0,39.8,album,True,229787.0,18
+una velita||bad bunny,Una Velita,Bad Bunny,2025-09-22,2025-09-27,6,7,2025-09-22,0,1,False,7,46,New Entry,34.0,41.8,single,True,239986.0,1
+hasta olvidarte||mau y ricky,Hasta Olvidarte,Mau y Ricky,2025-06-03,2025-06-08,6,23,2025-06-04,1,1,False,30,34,New Entry,28.2,29.0,album,False,188862.0,15
+no me quiero casar||bad bunny,NO ME QUIERO CASAR,Bad Bunny,2024-10-14,2024-10-19,6,22,2024-10-14,0,1,False,22,49,New Entry,29.0,34.4,album,True,225654.0,22
+bendecido||eladio carrion,Bendecido,Eladio Carrion,2025-01-21,2025-01-26,6,7,2025-01-21,0,1,False,7,45,New Entry,18.6,26.2,album,True,142736.0,17
+hermosa casualidad||sen senra,Hermosa Casualidad,Sen Senra & Aitana,2025-06-02,2025-06-09,6,39,2025-06-06,4,2,False,43,50,New Entry,42.4,43.8,single,False,205779.0,1
+dararí||aitana,Dararí,Aitana,2024-09-24,2024-09-29,6,13,2024-09-24,0,1,False,13,48,New Entry,23.4,30.4,album,False,170346.0,15
+provenza||karol g,PROVENZA,KAROL G,2025-07-25,2025-07-30,6,45,2025-07-26,1,1,False,50,46,New Entry,47.6,46.8,album,False,207626.0,17
+orgullosa de papá||cano,Orgullosa De Papá,Cano,2025-11-01,2025-11-23,6,45,2025-11-16,15,3,False,48,45,New Entry,47.6,47.0,album,False,174174.0,10
+hoy||valentino merlo,Hoy,Valentino Merlo & The La Planta,2025-09-29,2025-10-04,6,13,2025-10-02,3,1,False,19,14,New Entry,15.4,14.4,single,False,198495.0,1
+fantasías||mora,FANTASÍAS,Mora,2024-08-30,2024-09-04,6,9,2024-08-30,0,1,False,9,50,New Entry,22.0,30.2,album,True,191847.0,15
+taste||sabrina carpenter,Taste,Sabrina Carpenter,2025-08-29,2025-09-03,6,47,2025-08-31,2,1,False,48,50,New Entry,48.4,48.8,album,False,157279.0,12
+razones||ozuna,Razones,Ozuna & Anuel AA & Mambo Kingz,2025-06-30,2025-07-05,6,16,2025-06-30,0,1,False,16,46,New Entry,30.0,36.0,single,False,222727.0,1
+malicia||dellafuente,Malicia,DELLAFUENTE,2025-06-16,2025-06-21,6,29,2025-06-16,0,1,False,29,49,New Entry,40.8,44.8,album,False,177500.0,10
+sexesexy||mushkaa,SexeSexy,Mushkaa,2025-03-31,2025-04-13,6,40,2025-03-31,0,3,False,40,43,New Entry,44.6,45.2,album,False,232800.0,9
+cohete||shakira,Cohete,Shakira,2025-03-24,2025-03-30,6,21,2025-03-24,0,1,False,21,48,New Entry,40.0,45.4,album,False,172503.0,17
+don't lie||duki,don't liE,Duki,2024-06-25,2024-06-29,5,44,2024-06-28,3,1,False,49,50,New Entry,48.0,48.0,album,False,213892.0,14
+vuelve candy b||bad bunny,VUELVE CANDY B,Bad Bunny,2024-10-14,2024-10-18,5,19,2024-10-14,0,1,False,19,41,New Entry,32.2,32.2,album,True,266171.0,22
+fecha||feid,Fecha,Feid & Yandel,2025-04-14,2025-04-18,5,39,2025-04-17,3,1,False,50,45,New Entry,46.8,46.8,single,True,188600.0,5
+hey bb||saiko,HEY BB,SAIKO,2025-04-28,2025-05-02,5,26,2025-04-28,0,1,False,26,44,New Entry,36.2,36.2,album,False,163701.0,16
+g-wa||zheus,G-WA,ZHEUS,2025-11-21,2025-11-27,5,39,2025-11-23,2,1,True,48,39,New Entry,42.8,42.8,single,True,116107.0,1
+"ride or die, pt. 2 (with villano antillano & tokischa)||sevdaliza","Ride Or Die, Pt. 2 (with Villano Antillano & Tokischa)",Sevdaliza & Villano Antillano & Tokischa,2025-04-26,2025-05-12,5,26,2025-04-27,1,2,False,33,49,New Entry,40.0,40.0,single,True,158728.0,2
+the code||nemo,The Code,Nemo,2025-05-14,2025-05-18,5,24,2025-05-14,0,1,False,24,49,New Entry,36.8,36.8,single,False,180141.0,1
+trato de estar bien||duki,Trato De Estar Bien,Duki,2025-11-03,2025-11-09,5,37,2025-11-03,0,2,False,37,48,New Entry,44.0,44.0,album,False,213408.0,15
+last christmas - single version||wham!,Last Christmas - Single Version,Wham!,2024-12-23,2024-12-27,5,4,2024-12-25,2,1,False,49,6,New Entry,19.0,19.0,album,False,265960.0,16
+vou 787||bad bunny,VOU 787,Bad Bunny,2024-10-14,2024-10-18,5,13,2024-10-14,0,1,False,13,37,New Entry,27.2,27.2,album,True,123643.0,22
+europapa||joost,Europapa,Joost,2025-05-14,2025-05-18,5,33,2025-05-15,1,1,False,40,46,New Entry,40.6,40.6,single,False,160218.0,2
+espresso martini||rauw alejandro,Espresso Martini,Rauw Alejandro,2025-11-17,2025-11-21,5,21,2025-11-17,0,1,False,21,47,New Entry,35.2,35.2,album,True,191219.0,18
+romero santo||dellafuente,Romero Santo,DELLAFUENTE,2025-06-16,2025-06-21,5,31,2025-06-16,0,1,False,31,43,New Entry,40.6,40.6,album,False,191414.0,10
+nana del hilo rojo||saiko,NANA DEL HILO ROJO,SAIKO,2025-04-28,2025-05-02,5,16,2025-04-28,0,1,False,16,47,New Entry,27.0,27.0,album,False,163893.0,16
+baticano||bad bunny,BATICANO,Bad Bunny,2024-10-14,2024-10-18,5,23,2024-10-14,0,1,False,23,39,New Entry,32.6,32.6,album,True,256000.0,22
+que asco de todo||quevedo,QUE ASCO DE TODO,Quevedo,2025-11-24,2025-11-27,4,19,2025-11-24,0,1,True,19,35,New Entry,28.75,28.75,album,False,190304.0,18
+por atrás||quevedo,POR ATRÁS,Quevedo,2025-11-24,2025-11-27,4,11,2025-11-24,0,1,True,11,19,New Entry,16.75,16.75,album,False,171685.0,18
+baja pa' acá||rauw alejandro,Baja Pa' Acá,Rauw Alejandro,2025-11-17,2025-11-20,4,22,2025-11-17,0,1,False,22,48,New Entry,40.0,40.0,album,True,200000.0,18
+córcega||mora,CÓRCEGA,Mora,2024-08-30,2024-09-02,4,17,2024-08-30,0,1,False,17,48,New Entry,36.75,36.75,album,True,189001.0,15
+amaneció||quevedo,AMANECIÓ,Quevedo,2025-11-24,2025-11-27,4,13,2025-11-24,0,1,True,13,18,New Entry,17.0,17.0,album,False,255333.0,18
+remember me||duki,Remember Me,Duki,2024-07-19,2024-07-22,4,43,2024-07-19,0,1,False,43,48,New Entry,45.25,45.25,album,False,170624.0,15
+te fallé||quevedo,TE FALLÉ,Quevedo,2025-11-24,2025-11-27,4,17,2025-11-24,0,1,True,17,28,New Entry,25.25,25.25,album,False,219460.0,18
+t'as peur||aya nakamura,T'as peur,Aya Nakamura,2024-05-18,2024-05-21,4,45,2024-05-18,0,1,False,45,49,New Entry,46.0,46.0,album,False,215284.0,15
+si te pegas||rauw alejandro,SI TE PEGAS,Rauw Alejandro,2024-07-09,2024-07-12,4,30,2024-07-09,0,1,False,30,43,New Entry,36.75,36.75,album,True,183652.0,14
+boreal||saiko,BOREAL,SAIKO,2025-04-28,2025-05-01,4,22,2025-04-28,0,1,False,22,44,New Entry,35.5,35.5,album,False,165210.0,16
+buenas noches||quevedo,BUENAS NOCHES,Quevedo,2025-11-24,2025-11-27,4,18,2025-11-24,0,1,True,18,25,New Entry,25.25,25.25,album,False,238883.0,18
+shibatto||quevedo,SHIBATTO,Quevedo,2025-11-24,2025-11-27,4,3,2025-11-26,2,1,True,5,3,New Entry,3.75,3.75,album,False,138226.0,18
+chapiadora.com||quevedo,CHAPIADORA.COM,Quevedo,2025-11-24,2025-11-27,4,8,2025-11-24,0,1,True,8,17,New Entry,14.0,14.0,album,False,197418.0,18
+rockin' around the christmas tree||brenda lee,Rockin' Around The Christmas Tree,Brenda Lee,2024-12-24,2024-12-27,4,7,2024-12-25,1,1,False,47,11,New Entry,19.0,19.0,album,False,126266.0,12
+2am||sebastian yatra,2AM,Sebastian Yatra & Bad Gyal,2025-11-24,2025-11-27,4,31,2025-11-27,3,1,True,41,31,New Entry,39.5,39.5,single,False,196426.0,1
+rko||eladio carrion,RKO,Eladio Carrion,2025-01-21,2025-01-24,4,20,2025-01-21,0,1,False,20,45,New Entry,38.25,38.25,album,True,106666.0,17
+14 febreros||quevedo,14 FEBREROS,Quevedo,2025-11-24,2025-11-27,4,9,2025-11-24,0,1,True,9,16,New Entry,13.5,13.5,album,True,172422.0,18
+iguales||quevedo,IGUALES,Quevedo,2025-11-24,2025-11-27,4,3,2025-11-24,0,1,True,3,4,New Entry,3.5,3.5,album,False,183316.0,18
+pide||mora,PIDE,Mora,2024-08-30,2024-09-02,4,15,2024-08-30,0,1,False,15,46,New Entry,34.25,34.25,album,True,207903.0,15
+diamonds||mora,DIAMONDS,Mora,2024-08-30,2024-09-02,4,18,2024-08-30,0,1,False,18,45,New Entry,34.75,34.75,album,True,193367.0,15
+el estribillo||quevedo,EL ESTRIBILLO,Quevedo,2025-11-24,2025-11-27,4,16,2025-11-24,0,1,True,16,29,New Entry,24.75,24.75,album,False,161444.0,18
+el chacal||mora,EL CHACAL,Mora,2024-08-30,2024-09-02,4,10,2024-08-30,0,1,False,10,26,New Entry,19.75,19.75,album,True,197787.0,15
+noemú||quevedo,NOEMÚ,Quevedo,2025-11-24,2025-11-27,4,15,2025-11-24,0,1,True,15,23,New Entry,22.5,22.5,album,False,206910.0,18
+otra noche||myke towers,OTRA NOCHE,Myke Towers & Darell,2025-08-20,2025-08-23,4,36,2025-08-23,3,1,False,41,36,New Entry,39.25,39.25,single,True,224120.0,1
+maquillaje - remix||renn,Maquillaje - Remix,Renn & Myke Towers & Nio Garcia,2025-07-10,2025-07-14,4,25,2025-07-14,4,1,False,37,25,New Entry,30.0,30.0,single,True,286283.0,1
+maquillaje - remix||refracted arg,Maquillaje - Remix,refracted arg,2025-04-21,2025-04-24,4,32,2025-04-21,0,1,False,32,33,New Entry,34.5,34.5,album,False,207342.0,7
+mal de amores||natos y waor,Mal de amores,Natos y Waor & Israel B,2025-02-11,2025-02-17,4,29,2025-02-15,4,2,False,45,40,New Entry,37.75,37.75,single,False,255071.0,1
+los días contados||quevedo,LOS DÍAS CONTADOS,Quevedo,2025-11-24,2025-11-27,4,4,2025-11-24,0,1,True,4,6,New Entry,5.25,5.25,album,False,161943.0,18
+lokita||mora,LOKITA,Mora,2024-08-30,2024-09-02,4,13,2024-08-30,0,1,False,13,39,New Entry,28.75,28.75,album,True,154154.0,15
+no digas na||feid,No Digas Na,Feid & Yandel,2025-04-17,2025-04-20,4,48,2025-04-18,1,1,False,50,49,New Entry,48.75,48.75,single,False,208386.0,5
+laguna||mora,LAGUNA,Mora,2024-08-30,2024-09-02,4,11,2024-08-30,0,1,False,11,28,New Entry,21.5,21.5,album,True,246593.0,15
+dicelo||lianet rivero,Dicelo,Lianet Rivero & Lia & Gatillo,2024-10-20,2024-10-23,4,24,2024-10-21,1,1,False,29,32,New Entry,28.25,28.25,single,False,153563.0,1
+halo||quevedo,HALO,Quevedo,2025-11-24,2025-11-27,4,7,2025-11-24,0,1,True,7,8,New Entry,7.5,7.5,album,False,181261.0,18
+gran vía||quevedo,GRAN VÍA,Quevedo,2025-11-24,2025-11-27,4,1,2025-11-24,0,1,True,1,1,New Entry,1.0,1.0,album,False,213528.0,18
+mr. moondial||quevedo,MR. MOONDIAL,Quevedo,2025-11-24,2025-11-27,4,5,2025-11-25,1,1,True,6,5,New Entry,5.5,5.5,album,False,165762.0,18
+la raíz d€l mal||cruz cafuné,la raíz d€l mal,Cruz Cafuné,2025-07-21,2025-07-26,4,42,2025-07-21,0,2,False,42,50,New Entry,47.5,47.5,single,True,133767.0,6
+perros&gata$||nicki nicole,PERROS&GATA$,Nicki Nicole & SAIKO,2025-07-04,2025-07-07,4,45,2025-07-04,0,1,False,45,50,New Entry,46.5,46.5,single,False,179612.0,1
+la canción feliz del disco||eladio carrion,La Canción Feliz Del Disco,Eladio Carrion,2025-01-21,2025-01-24,4,13,2025-01-21,0,1,False,13,50,New Entry,39.0,39.0,album,True,173524.0,17
+la 125||quevedo,LA 125,Quevedo,2025-11-24,2025-11-27,4,10,2025-11-24,0,1,True,10,22,New Entry,18.25,18.25,album,False,194286.0,18
+ktm||jhayco,KTM,Jhayco & Bryant Myers & Luar La L,2025-03-24,2025-03-28,4,16,2025-03-24,0,1,False,16,49,New Entry,41.25,41.25,single,True,366760.0,1
+kassandra||quevedo,KASSANDRA,Quevedo,2025-11-24,2025-11-27,4,2,2025-11-24,0,1,True,2,2,New Entry,2.0,2.0,album,False,183172.0,18
+penas de antaño||bizarrap,Penas de Antaño,Bizarrap & Milo j,2024-10-09,2024-10-12,4,44,2024-10-10,1,1,False,48,50,New Entry,46.5,46.5,single,False,201272.0,5
+deportivo||blessd,DEPORTIVO,Blessd & Anuel AA,2025-11-16,2025-11-23,4,35,2025-11-23,7,2,False,50,35,New Entry,43.5,43.5,single,True,218701.0,1
+it's the most wonderful time of the year||andy williams,It's the Most Wonderful Time of the Year,Andy Williams,2024-12-25,2024-12-27,3,12,2024-12-25,0,1,False,12,24,New Entry,20.0,20.0,album,False,151000.0,12
+cha cha cha||käärijä,Cha Cha Cha,Käärijä,2024-05-18,2024-05-20,3,37,2024-05-18,0,1,False,37,48,New Entry,42.666666666666664,42.666666666666664,single,False,175161.0,1
+santa tell me||ariana grande,Santa Tell Me,Ariana Grande,2024-12-25,2024-12-27,3,17,2024-12-25,0,1,False,17,29,New Entry,25.0,25.0,single,False,204093.0,1
+it's beginning to look a lot like christmas||michael bublé,It's Beginning to Look a Lot like Christmas,Michael Bublé,2024-12-25,2024-12-27,3,16,2024-12-25,0,1,False,16,28,New Entry,24.0,24.0,album,False,207199.0,21
+feliz navidad||josé feliciano,Feliz Navidad,José Feliciano,2024-12-25,2024-12-27,3,5,2024-12-25,0,1,False,5,14,New Entry,11.0,11.0,album,False,182066.0,15
+mi droga||myke towers,MI DROGA,Myke Towers,2024-05-18,2024-05-20,3,46,2024-05-18,0,1,False,46,50,New Entry,48.666666666666664,48.666666666666664,album,True,163240.0,23
+brindis||duki,Brindis,Duki,2025-11-03,2025-11-07,3,30,2025-11-03,0,2,False,30,50,New Entry,40.333333333333336,40.333333333333336,album,True,180750.0,15
+alakran||feid,ALAKRAN,Feid,2024-12-02,2024-12-05,3,24,2024-12-02,0,1,False,24,48,New Entry,39.333333333333336,39.333333333333336,album,False,90613.0,10
+sin gato (miau!)||rels b,Sin Gato (MIAU!),Rels B,2024-05-28,2024-06-03,3,45,2024-05-28,0,2,False,45,48,New Entry,47.666666666666664,47.666666666666664,single,False,148800.0,1
+sleigh ride||the ronettes,Sleigh Ride,The Ronettes,2024-12-25,2024-12-27,3,28,2024-12-25,0,1,False,28,50,New Entry,42.666666666666664,42.666666666666664,album,False,181266.0,15
+sofi - remix||samueliyo baby,Sofi - Remix,Samueliyo Baby & KEVIN ROLDAN,2024-12-12,2024-12-14,3,22,2024-12-12,0,1,False,22,40,New Entry,32.333333333333336,32.333333333333336,single,False,171606.0,1
+underneath the tree||kelly clarkson,Underneath the Tree,Kelly Clarkson,2024-12-25,2024-12-27,3,22,2024-12-25,0,1,False,22,40,New Entry,34.0,34.0,album,False,229640.0,14
+jingle bell rock||bobby helms,Jingle Bell Rock,Bobby Helms,2024-12-25,2024-12-27,3,10,2024-12-25,0,1,False,10,20,New Entry,16.666666666666668,16.666666666666668,single,False,130973.0,2
+let it snow! let it snow! let it snow!||dean martin,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,2024-12-25,2024-12-27,3,15,2024-12-25,0,1,False,15,27,New Entry,23.0,23.0,album,False,117146.0,12
+aqyne||aitana,AQYNE,Aitana,2024-09-27,2024-09-29,3,40,2024-09-28,1,1,False,41,40,New Entry,40.333333333333336,40.333333333333336,album,False,181426.0,15
+holly jolly christmas||michael bublé,Holly Jolly Christmas,Michael Bublé,2024-12-25,2024-12-27,3,24,2024-12-25,0,1,False,24,45,New Entry,38.0,38.0,album,False,119786.0,16
+historias por contar||operación triunfo 2023,Historias Por Contar,Operación Triunfo 2023,2025-02-22,2025-02-24,3,28,2025-02-22,0,1,False,28,50,New Entry,39.0,39.0,single,False,192042.0,1
+solita y sueltaaa||rels b,Solita y SueltAAA,Rels B,2024-07-23,2024-07-25,3,49,2024-07-25,2,1,False,50,49,New Entry,49.666666666666664,49.666666666666664,album,False,155789.0,9
+snowman||sia,Snowman,Sia,2024-12-25,2024-12-27,3,27,2024-12-25,0,1,False,27,42,New Entry,37.0,37.0,album,False,165900.0,13
+paz||morad,Paz,Morad,2024-05-18,2024-05-20,3,44,2024-05-18,0,1,False,44,47,New Entry,46.0,46.0,album,False,186000.0,19
+ayer||dellafuente,Ayer,DELLAFUENTE,2025-06-16,2025-06-18,2,37,2025-06-16,0,1,False,37,49,New Entry,43.0,43.0,album,False,155700.0,10
+de plastilina||lola indigo,DE PLASTILINA,Lola Indigo & Pepe y Vizio,2024-10-21,2024-10-22,2,40,2024-10-21,0,1,False,40,50,New Entry,45.0,45.0,single,False,209533.0,1
+shars 2023||al safir,Shars 2023,Al Safir,2024-11-30,2024-12-01,2,21,2024-11-30,0,1,False,21,21,New Entry,21.0,21.0,single,False,163342.0,1
+ferxxo 30||feid,FERXXO 30,Feid,2024-10-07,2024-10-13,2,32,2024-10-07,0,2,False,32,50,New Entry,41.0,41.0,album,False,173760.0,16
+"ptazeta: bzrp music sessions, vol. 45||paul thin","Ptazeta: Bzrp Music Sessions, Vol. 45",Paul Thin & RUSLANA,2025-01-18,2025-01-19,2,42,2025-01-18,0,1,False,42,50,New Entry,46.0,46.0,single,False,156973.0,1
+un deseo||mora,UN DESEO,Mora,2024-08-30,2024-08-31,2,20,2024-08-30,0,1,False,20,42,New Entry,31.0,31.0,album,True,218883.0,15
+ferxxo edition||feid,FERXXO EDITION,Feid,2024-09-30,2024-10-01,2,43,2024-09-30,0,1,False,43,43,New Entry,43.0,43.0,album,False,161746.0,15
+cosa nuestra||rauw alejandro,Cosa Nuestra,Rauw Alejandro,2025-11-17,2025-11-18,2,16,2025-11-17,0,1,False,16,44,New Entry,30.0,30.0,album,True,260454.0,18
+la rijana||saiko,LA RIJANA,SAIKO,2025-04-28,2025-04-29,2,41,2025-04-28,0,1,False,41,47,New Entry,44.0,44.0,album,False,137172.0,16
+gangsters y pistolas||feid,GANGSTERS Y PISTOLAS,Feid,2024-09-30,2024-10-01,2,25,2024-09-30,0,1,False,25,25,New Entry,25.0,25.0,album,False,170693.0,15
+birds of a feather||billie eilish,BIRDS OF A FEATHER,Billie Eilish,2025-06-12,2025-06-13,2,49,2025-06-12,0,1,False,49,49,New Entry,49.0,49.0,album,False,210373.0,10
+la roja baila - himno oficial de la selección española||sergio ramos,La roja baila - Himno oficial de la selección española,Sergio Ramos & Niña Pastori & RedOne,2025-07-15,2025-07-16,2,9,2025-07-15,0,1,False,9,9,New Entry,9.0,9.0,single,False,235384.0,1
+pasaporte||rauw alejandro,Pasaporte,Rauw Alejandro & Mr. Naisgai,2025-09-29,2025-11-17,2,43,2025-11-17,49,2,False,49,43,New Entry,46.0,46.0,single,False,265119.0,1
+spanish teteo||rvfv,SPANISH TETEO,Rvfv & Rels B & Omar Montes,2024-09-10,2024-09-11,2,50,2024-09-10,0,1,False,50,50,New Entry,50.0,50.0,single,True,181176.0,1
+marea||mora,MAREA,Mora,2024-08-30,2024-08-31,2,24,2024-08-30,0,1,False,24,49,New Entry,36.5,36.5,album,True,148082.0,15
+finales de agosto||saiko,FINALES DE AGOSTO,SAIKO,2025-04-28,2025-04-29,2,40,2025-04-28,0,1,False,40,45,New Entry,42.5,42.5,album,False,177034.0,16
+cosmeticos||myke towers,COSMETICOS,Myke Towers,2024-11-25,2024-11-29,2,33,2024-11-25,0,2,False,33,48,New Entry,40.5,40.5,album,True,141862.0,23
+problemas mentales||jzaeb,Problemas Mentales,JZAEB & Eix,2025-03-20,2025-03-22,2,22,2025-03-22,2,1,False,23,22,New Entry,22.5,22.5,single,True,229151.0,1
+competencia||myke towers,COMPETENCIA,Myke Towers,2025-08-24,2025-08-25,2,19,2025-08-24,0,1,False,19,49,New Entry,34.0,34.0,album,True,190826.0,20
+gata only (mashup)||dj agus lima,Gata Only (Mashup),Dj Agus Lima,2025-05-09,2025-05-10,2,5,2025-05-09,0,1,False,5,5,New Entry,5.0,5.0,album,False,215400.0,9
+caída del cielo <3||rels b,caída del cielo <3,Rels B,2025-04-28,2025-05-01,2,38,2025-04-28,0,2,False,38,48,New Entry,43.0,43.0,album,True,133220.0,13
+ritmo de medallo||feid,RITMO DE MEDALLO,Feid,2024-09-30,2024-10-01,2,37,2024-09-30,0,1,False,37,37,New Entry,37.0,37.0,album,False,118693.0,15
+demo #5: nostalgia - spanglish version||flowgpt,DEMO #5: nostalgIA - Spanglish Version,FlowGPT,2024-11-08,2024-11-09,2,12,2024-11-09,1,1,False,20,12,New Entry,16.0,16.0,single,True,220405.0,1
+rompeolas||martin urrutia,rompeolas,Martin Urrutia,2025-04-12,2025-04-18,2,39,2025-04-18,6,2,False,45,39,New Entry,42.0,42.0,single,False,162519.0,1
+espectacular||sky rompiendo,Espectacular,Sky Rompiendo & Rauw Alejandro,2025-04-25,2025-04-27,2,49,2025-04-25,0,1,False,49,50,New Entry,49.5,49.5,single,False,185739.0,1
+mis tías||juanjo bona,Mis Tías,Juanjo Bona,2025-07-21,2025-07-23,2,44,2025-07-21,0,1,False,44,47,New Entry,45.5,45.5,single,False,158400.0,1
+"milo j: bzrp music sessions, vol. 57||paul thin","Milo J: Bzrp Music Sessions, Vol. 57",Paul Thin,2025-02-01,2025-02-02,2,39,2025-02-01,0,1,False,39,50,New Entry,44.5,44.5,single,False,153024.0,1
+ayer y hoy||mora,AYER Y HOY,Mora,2024-08-30,2024-08-31,2,23,2024-08-30,0,1,False,23,46,New Entry,34.5,34.5,album,True,317016.0,15
+4 prez||cruz cafuné,4 PREZ,Cruz Cafuné,2024-05-28,2024-05-29,2,35,2024-05-28,0,1,False,35,46,New Entry,40.5,40.5,album,True,149484.0,23
+cosas pendientes||maluma,Cosas Pendientes,Maluma,2025-11-24,2025-11-27,2,37,2025-11-27,3,2,True,48,37,New Entry,42.5,42.5,single,False,184462.0,1
+fecha - intro extended||renzo pianciola,Fecha - Intro Extended,Renzo Pianciola,2025-04-19,2025-04-20,2,46,2025-04-20,1,1,False,47,46,New Entry,46.5,46.5,single,False,189802.0,1
+privilegios||feid,PRIVILEGIOS,Feid,2024-09-30,2024-10-01,2,46,2024-09-30,0,1,False,46,46,New Entry,46.0,46.0,album,False,185840.0,15
+se te nota (feat. peso pluma)||myke towers,SE TE NOTA (feat. Peso Pluma),Myke Towers,2025-08-24,2025-08-25,2,27,2025-08-24,0,1,False,27,47,New Entry,37.0,37.0,album,True,190106.0,20
+feliz navidad||saiko,Feliz Navidad,Saiko,2024-12-19,2024-12-20,2,36,2024-12-19,0,1,False,36,46,New Entry,41.0,41.0,single,False,218282.0,3
+quevedo #49 after hour the mixtape||dj saot st,QUEVEDO #49 AFTER HOUR THE MIXTAPE,DJ Saot ST,2024-06-04,2024-06-04,1,48,2024-06-04,0,1,False,48,48,New Entry,48.0,48.0,album,False,120000.0,49
+latte (feat. maria becerra)||the academy: segunda misión,LATTE (feat. Maria Becerra),The Academy: Segunda Misión & Sech & Dalex,2025-03-31,2025-03-31,1,43,2025-03-31,0,1,False,43,43,New Entry,43.0,43.0,album,True,260534.0,9
+aunque llegue otro (feat. jay wheeler)||myke towers,AUNQUE LLEGUE OTRO (feat. Jay Wheeler),Myke Towers,2025-08-24,2025-08-24,1,23,2025-08-24,0,1,False,23,23,New Entry,23.0,23.0,album,True,197800.0,20
+hala madrid ...y nada más||real madrid,Hala Madrid ...y nada más,Real Madrid,2025-06-03,2025-06-03,1,43,2025-06-03,0,1,False,43,43,New Entry,43.0,43.0,single,False,177000.0,1
+tu ritmo||eladio carrion,Tu Ritmo,Eladio Carrion,2025-01-21,2025-01-21,1,21,2025-01-21,0,1,False,21,21,New Entry,21.0,21.0,album,True,158446.0,17
+attitude (feat. charlie wilson & cash cobain)||don toliver,ATTITUDE (FEAT. CHARLIE WILSON & CASH COBAIN),Don Toliver,2025-06-21,2025-06-21,1,46,2025-06-21,0,1,False,46,46,New Entry,46.0,46.0,album,True,161053.0,16
+let it snow! let it snow! let it snow! (with the b. swanson quartet)||frank sinatra,Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet),Frank Sinatra,2024-12-25,2024-12-25,1,33,2024-12-25,0,1,False,33,33,New Entry,33.0,33.0,album,False,155453.0,14
+dinero y fama (feat. omar montes)||myke towers,DINERO y FAMA (feat. Omar Montes),Myke Towers,2025-08-24,2025-08-24,1,40,2025-08-24,0,1,False,40,40,New Entry,40.0,40.0,album,True,215946.0,20
+la vuelta||feid,LA VUELTA,Feid,2024-12-02,2024-12-02,1,48,2024-12-02,0,1,False,48,48,New Entry,48.0,48.0,album,False,121920.0,10
+"1 de enero, puntacana||rels b","1 de Enero, Puntacana",Rels B,2025-04-28,2025-04-28,1,45,2025-04-28,0,1,False,45,45,New Entry,45.0,45.0,album,False,95000.0,13
+amar de nuevo||rauw alejandro,Amar De Nuevo,Rauw Alejandro,2025-11-17,2025-11-17,1,45,2025-11-17,0,1,False,45,45,New Entry,45.0,45.0,album,True,268042.0,18
+ritual||myke towers,RITUAL,Myke Towers,2024-11-25,2024-11-25,1,48,2024-11-25,0,1,False,48,48,New Entry,48.0,48.0,album,True,154432.0,23
+hardaway||duki,Hardaway,Duki,2025-11-03,2025-11-03,1,35,2025-11-03,0,1,False,35,35,New Entry,35.0,35.0,album,True,216432.0,15
+50 palos||feid,50 PALOS,Feid,2024-12-02,2024-12-02,1,38,2024-12-02,0,1,False,38,38,New Entry,38.0,38.0,album,True,167240.0,10
+cómo te atreves||morat,Cómo Te Atreves,Morat,2025-03-02,2025-03-02,1,45,2025-03-02,0,1,False,45,45,New Entry,45.0,45.0,album,False,240560.0,12
+desquite||feid,DESQUITE,Feid,2024-12-02,2024-12-02,1,39,2024-12-02,0,1,False,39,39,New Entry,39.0,39.0,album,False,133546.0,10
+detrás del dj||rels b,Detrás del DJ,Rels B,2025-04-28,2025-04-28,1,39,2025-04-28,0,1,False,39,39,New Entry,39.0,39.0,album,True,119354.0,13
+probemas mentales||jzaeb,Probemas Mentales,JZAEB & Eix,2025-03-07,2025-03-07,1,48,2025-03-07,0,1,False,48,48,New Entry,48.0,48.0,single,True,229151.0,1
+yankee 150||yandel,Yankee 150,Yandel & Feid & Daddy Yankee,2024-06-18,2024-06-18,1,46,2024-06-18,0,1,False,46,46,New Entry,46.0,46.0,single,True,242667.0,1
+ya es navidad popurrí: ya es navidad- zúmbale a la pandereta - ya vienen los reyes magos - arre borriquito - ya es navidad||raya real,Ya es Navidad Popurrí: Ya es Navidad- Zúmbale a la pandereta - Ya vienen los Reyes Magos - Arre Borriquito - Ya es Navidad,Raya Real,2024-12-25,2024-12-25,1,34,2024-12-25,0,1,False,34,34,New Entry,34.0,34.0,album,False,262144.0,9
+i can do it with a broken heart||taylor swift,I Can Do It With a Broken Heart,Taylor Swift,2025-04-23,2025-04-23,1,50,2025-04-23,0,1,False,50,50,New Entry,50.0,50.0,album,True,218004.0,16
+la gata bajo la lluvia||naiara,La Gata Bajo La Lluvia,Naiara,2025-01-25,2025-01-25,1,46,2025-01-25,0,1,False,46,46,New Entry,46.0,46.0,single,False,164678.0,1
+vampire||olivia rodrigo,vampire,Olivia Rodrigo,2024-07-02,2024-07-02,1,48,2024-07-02,0,1,False,48,48,New Entry,48.0,48.0,single,True,219724.0,1
+heavyweight||eladio carrion,Heavyweight,Eladio Carrion,2025-05-04,2025-05-04,1,49,2025-05-04,0,1,False,49,49,New Entry,49.0,49.0,single,True,164776.0,5
+la noia||angelina mango,la noia,Angelina Mango,2025-05-14,2025-05-14,1,47,2025-05-14,0,1,False,47,47,New Entry,47.0,47.0,single,False,189124.0,1
+heavy is the crown||linkin park,Heavy Is the Crown,Linkin Park,2025-09-27,2025-09-27,1,49,2025-09-27,0,1,False,49,49,New Entry,49.0,49.0,single,False,167012.0,2
+cruel summer||taylor swift,Cruel Summer,Taylor Swift,2025-06-01,2025-06-01,1,39,2025-06-01,0,1,False,39,39,New Entry,39.0,39.0,album,False,178426.0,18
+dios #1||cruz cafuné,Dios #1,Cruz Cafuné,2024-05-28,2024-05-28,1,43,2024-05-28,0,1,False,43,43,New Entry,43.0,43.0,album,True,200125.0,23
+volver||tainy,VOLVER,Tainy,2024-07-02,2024-07-02,1,49,2024-07-02,0,1,False,49,49,New Entry,49.0,49.0,album,True,185806.0,19
+la torre picasso||arde bogotá,La Torre Picasso,Arde Bogotá,2025-09-15,2025-09-15,1,46,2025-09-15,0,1,False,46,46,New Entry,46.0,46.0,single,False,484573.0,1
+headshot||anuel aa,Headshot,Anuel AA,2025-09-22,2025-09-22,1,29,2025-09-22,0,1,False,29,29,New Entry,29.0,29.0,single,True,409259.0,1
+luchas mentales||eladio carrion,Luchas Mentales,Eladio Carrion,2025-01-21,2025-01-21,1,43,2025-01-21,0,1,False,43,43,New Entry,43.0,43.0,album,False,166835.0,17
+tranquila baby||eladio carrion,Tranquila Baby,Eladio Carrion,2025-01-21,2025-01-21,1,32,2025-01-21,0,1,False,32,32,New Entry,32.0,32.0,album,True,128000.0,17
+otro round||myke towers,OTRO ROUND,Myke Towers,2024-11-25,2024-11-25,1,50,2024-11-25,0,1,False,50,50,New Entry,50.0,50.0,album,True,134131.0,23
+otra oportunidad||myke towers,OTRA OPORTUNIDAD,Myke Towers,2025-08-24,2025-08-24,1,25,2025-08-24,0,1,False,25,25,New Entry,25.0,25.0,album,True,169026.0,20
+sigo enamorau'||eladio carrion,Sigo Enamorau',Eladio Carrion,2025-01-21,2025-01-21,1,17,2025-01-21,0,1,False,17,17,New Entry,17.0,17.0,album,True,194941.0,17
+figo||dellafuente,Figo,DELLAFUENTE & Morad,2024-12-02,2024-12-02,1,44,2024-12-02,0,1,False,44,44,New Entry,44.0,44.0,single,False,184565.0,6
+cine 🚬||duki,Cine 🚬,Duki,2025-11-03,2025-11-03,1,42,2025-11-03,0,1,False,42,42,New Entry,42.0,42.0,album,True,142957.0,15
+mejor así||myke towers,MEJOR ASÍ,Myke Towers,2025-08-24,2025-08-24,1,37,2025-08-24,0,1,False,37,37,New Entry,37.0,37.0,album,True,219480.0,20
+mencionar||eladio carrion,Mencionar,Eladio Carrion,2025-01-21,2025-01-21,1,42,2025-01-21,0,1,False,42,42,New Entry,42.0,42.0,album,False,141818.0,17
+caché||myke towers,CACHÉ,Myke Towers,2025-08-24,2025-08-24,1,47,2025-08-24,0,1,False,47,47,New Entry,47.0,47.0,album,True,196906.0,20
+mi cuarto||tiago pzk,Mi Cuarto,Tiago PZK & Rels B,2025-10-27,2025-10-27,1,46,2025-10-27,0,1,False,46,46,New Entry,46.0,46.0,single,False,131688.0,1
+call me maybe||duki,CALL ME MAYBE,Duki,2024-12-10,2024-12-10,1,50,2024-12-10,0,1,False,50,50,New Entry,50.0,50.0,single,False,222401.0,1
+cangrinaje||cruz cafuné,Cangrinaje,Cruz Cafuné,2024-05-28,2024-05-28,1,48,2024-05-28,0,1,False,48,48,New Entry,48.0,48.0,album,True,211765.0,23
+sexo desenfrenado||myke towers,SEXO DESENFRENADO,Myke Towers,2025-08-24,2025-08-24,1,45,2025-08-24,0,1,False,45,45,New Entry,45.0,45.0,album,True,243360.0,20
+do it 4 th€ gram||cruz cafuné,do it 4 th€ gram,Cruz Cafuné,2025-07-21,2025-07-21,1,34,2025-07-21,0,1,False,34,34,New Entry,34.0,34.0,single,True,150582.0,6
+cartera & tacos||myke towers,CARTERA & TACOS,Myke Towers,2024-11-25,2024-11-25,1,47,2024-11-25,0,1,False,47,47,New Entry,47.0,47.0,album,True,129932.0,23
+caserio||yandel,Caserio,Yandel & SAIKO,2025-03-10,2025-03-10,1,41,2025-03-10,0,1,False,41,41,New Entry,41.0,41.0,single,True,189524.0,1
+obvio||myke towers,OBVIO,Myke Towers,2024-11-25,2024-11-25,1,25,2024-11-25,0,1,False,25,25,New Entry,25.0,25.0,album,True,162447.0,23
+el destello||juanjo bona,El Destello,Juanjo Bona & Martin Urrutia,2025-10-06,2025-10-06,1,36,2025-10-06,0,1,False,36,36,New Entry,36.0,36.0,single,False,160684.0,1
+mil mujeres||rauw alejandro,Mil Mujeres,Rauw Alejandro,2025-11-17,2025-11-17,1,36,2025-11-17,0,1,False,36,36,New Entry,36.0,36.0,album,True,168922.0,18
+emrata||myke towers,EMRATA,Myke Towers,2024-11-25,2024-11-25,1,46,2024-11-25,0,1,False,46,46,New Entry,46.0,46.0,album,True,225507.0,23
+escriurem||chiara oliver,Escriurem,Chiara Oliver & Martin Urrutia,2025-01-25,2025-01-25,1,47,2025-01-25,0,1,False,47,47,New Entry,47.0,47.0,single,False,189146.0,1
+rapeadita love||rels b,Rapeadita LOVE,Rels B,2025-04-28,2025-04-28,1,44,2025-04-28,0,1,False,44,44,New Entry,44.0,44.0,album,True,140439.0,13
+rang€ rov€r||cruz cafuné,rang€ rov€r,Cruz Cafuné,2025-07-21,2025-07-21,1,47,2025-07-21,0,1,False,47,47,New Entry,47.0,47.0,single,True,117213.0,6
+like i can (feat. aitana)||sam smith,Like I Can (feat. Aitana),Sam Smith & Aitana,2025-08-10,2025-08-10,1,42,2025-08-10,0,1,False,42,42,New Entry,42.0,42.0,single,False,166707.0,1
+sonrisa||eladio carrion,Sonrisa,Eladio Carrion,2025-01-21,2025-01-21,1,16,2025-01-21,0,1,False,16,16,New Entry,16.0,16.0,album,True,152380.0,17
+lo que no ves de mí||juanjo bona,Lo que no ves de mí,Juanjo Bona,2025-04-18,2025-04-18,1,38,2025-04-18,0,1,False,38,38,New Entry,38.0,38.0,single,False,144000.0,1
+todo lit||eladio carrion,Todo Lit,Eladio Carrion,2025-01-21,2025-01-21,1,23,2025-01-21,0,1,False,23,23,New Entry,23.0,23.0,album,True,241951.0,17
+pa' la vuelta||eladio carrion,PA' LA VUELTA,Eladio Carrion & Morad,2024-08-06,2024-08-06,1,49,2024-08-06,0,1,False,49,49,New Entry,49.0,49.0,single,True,224041.0,1
+timeless (with playboi carti)||the weeknd,Timeless (with Playboi Carti),The Weeknd & Playboi Carti,2025-09-29,2025-09-29,1,50,2025-09-29,0,1,False,50,50,New Entry,50.0,50.0,single,True,256000.0,1
+m€ntiras||cruz cafuné,m€ntiras,Cruz Cafuné,2025-07-21,2025-07-21,1,43,2025-07-21,0,1,False,43,43,New Entry,43.0,43.0,single,True,151841.0,6
+bandit||don toliver,BANDIT,Don Toliver,2025-06-21,2025-06-21,1,27,2025-06-21,0,1,False,27,27,New Entry,27.0,27.0,album,True,147706.0,16
+barro||duki,Barro,Duki,2025-10-20,2025-10-20,1,40,2025-10-20,0,1,False,40,40,New Entry,40.0,40.0,single,False,201052.0,1
+"fé, cojones y paciencia||eladio carrion","Fé, Cojones y Paciencia",Eladio Carrion,2025-01-21,2025-01-21,1,38,2025-01-21,0,1,False,38,38,New Entry,38.0,38.0,album,True,190243.0,17
+frío||myke towers,FRÍO,Myke Towers,2025-08-24,2025-08-24,1,36,2025-08-24,0,1,False,36,36,New Entry,36.0,36.0,album,True,160373.0,20
+fosforito||dellafuente,Fosforito,DELLAFUENTE,2025-06-16,2025-06-16,1,46,2025-06-16,0,1,False,46,46,New Entry,46.0,46.0,album,False,178782.0,10
+ma meilleure ennemie (from the series arcane league of legends)||stromae,Ma Meilleure Ennemie (from the series Arcane League of Legends),Stromae & Pomme & Arcane,2025-11-27,2025-11-27,1,38,2025-11-27,0,1,True,38,38,New Entry,38.0,38.0,single,False,147973.0,1
+quién es dei v?||dei v,Quién es Dei V?,Dei V,2025-06-16,2025-06-16,1,50,2025-06-16,0,1,False,50,50,New Entry,50.0,50.0,album,True,162244.0,16
+tanta droga||eladio carrion,Tanta Droga,Eladio Carrion,2025-01-21,2025-01-21,1,27,2025-01-21,0,1,False,27,27,New Entry,27.0,27.0,album,True,248878.0,17
+mama's boy||eladio carrion,Mama's Boy,Eladio Carrion,2025-01-21,2025-01-21,1,34,2025-01-21,0,1,False,34,34,New Entry,34.0,34.0,album,False,222272.0,17
+mamasota||manuel turizo,Mamasota,Manuel Turizo & Yandel,2025-03-15,2025-03-15,1,50,2025-03-15,0,1,False,50,50,New Entry,50.0,50.0,single,False,216424.0,1
+"flowhot (feat. arcángel, de la ghetto, randy)||the academy: segunda misión","FLOWHOT (feat. Arcángel, De La Ghetto, Randy)",The Academy: Segunda Misión & Sech & Dalex,2025-03-31,2025-03-31,1,32,2025-03-31,0,1,False,32,32,New Entry,32.0,32.0,album,True,233099.0,9
+oye bb||omar montes,Oye BB,Omar Montes & Nicky Jam,2024-11-11,2024-11-11,1,43,2024-11-11,0,1,False,43,43,New Entry,43.0,43.0,single,False,147662.0,1
+committed||rauw alejandro,Committed,Rauw Alejandro,2025-11-17,2025-11-17,1,29,2025-11-17,0,1,False,29,29,New Entry,29.0,29.0,album,True,159344.0,18
+beso prohibido||beny jr,Beso Prohibido,Beny Jr,2025-09-07,2025-09-07,1,49,2025-09-07,0,1,False,49,49,New Entry,49.0,49.0,album,False,152866.0,14
+il capo||rauw alejandro,IL Capo,Rauw Alejandro,2025-11-17,2025-11-17,1,38,2025-11-17,0,1,False,38,38,New Entry,38.0,38.0,album,True,249599.0,18
